@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Karakter</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     KARAKTER SEÇİM EKRANI
+══════════════════════════════════════════ -->
+<div id="selection-screen" class="hidden">
+    <div class="panel right-panel">
+        <div class="panel-header">
+            <div class="server-badge">P5</div>
+            <div>
+                <h2>KARAKTERLERİN</h2>
+                <p class="member-label" id="member-label"></p>
+            </div>
+        </div>
+        <div class="divider"></div>
+
+        <div id="char-slots" class="char-slots"></div>
+
+        <div id="delete-confirm" class="delete-confirm hidden">
+            <p>Bu karakteri silmek istediğine emin misin?<br/><strong>Bu işlem geri alınamaz.</strong></p>
+            <div class="btn-row">
+                <button class="btn-danger" id="confirm-delete-btn">Evet, Sil</button>
+                <button class="btn-ghost" id="cancel-delete-btn">İptal</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     KARAKTER OLUŞTURMA — ADIM 1: Temel Bilgi
+══════════════════════════════════════════ -->
+<div id="create-step1" class="hidden">
+    <div class="panel right-panel">
+        <div class="panel-header">
+            <div class="server-badge">P5</div>
+            <div>
+                <h2>YENİ KARAKTER</h2>
+                <p class="member-label">Temel Bilgiler</p>
+            </div>
+        </div>
+        <div class="divider"></div>
+
+        <div class="form-body">
+            <div class="gender-select">
+                <button class="gender-btn active" id="gender-male" data-gender="0">ERKEK</button>
+                <button class="gender-btn" id="gender-female" data-gender="1">KADIN</button>
+            </div>
+
+            <div class="field-group">
+                <label>Ad</label>
+                <input type="text" id="inp-firstname" placeholder="Karakterin adı" maxlength="30"/>
+            </div>
+            <div class="field-group">
+                <label>Soyad</label>
+                <input type="text" id="inp-lastname" placeholder="Karakterin soyadı" maxlength="30"/>
+            </div>
+            <div class="field-group">
+                <label>Ülke / Uyruk</label>
+                <select id="inp-country">
+                    <option value="">Seç...</option>
+                    <option>Amerikalı</option>
+                    <option>İngiliz</option>
+                    <option>İrlandalı</option>
+                    <option>İskoç</option>
+                    <option>İtalyan</option>
+                    <option>Alman</option>
+                    <option>Fransız</option>
+                    <option>İspanyol</option>
+                    <option>Portekizli</option>
+                    <option>Meksikalı</option>
+                    <option>Kübalı</option>
+                    <option>Porto Rikolu</option>
+                    <option>Dominikli</option>
+                    <option>Kolombiyalı</option>
+                    <option>Brezilyalı</option>
+                    <option>Rus</option>
+                    <option>Ukraynalı</option>
+                    <option>Polonyalı</option>
+                    <option>Yunan</option>
+                    <option>Ermeni</option>
+                    <option>Nijeryalı</option>
+                    <option>Çinli</option>
+                    <option>Japon</option>
+                    <option>Koreli</option>
+                    <option>Vietnamlı</option>
+                    <option>Hintli</option>
+                    <option>Diğer</option>
+                </select>
+            </div>
+
+            <div id="step1-error" class="error-box hidden"></div>
+
+            <div class="btn-row mt">
+                <button class="btn-ghost" id="back-to-selection">← Geri</button>
+                <button class="btn-accent" id="step1-next">Görünüm →</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     KARAKTER OLUŞTURMA — ADIM 2: Görünüm
+══════════════════════════════════════════ -->
+<div id="create-step2" class="hidden">
+    <div class="appearance-panel">
+
+        <!-- Kamera odak çubuğu -->
+        <div class="preset-bar">
+            <button class="preset-btn" data-focus="fullbody">Tam</button>
+            <button class="preset-btn" data-focus="face">Yüz</button>
+            <button class="preset-btn" data-focus="hair">Saç</button>
+            <button class="preset-btn" data-focus="upperbody">Üst</button>
+            <button class="preset-btn" data-focus="lowerbody">Alt</button>
+            <button class="preset-btn" data-focus="shoes">Ayak</button>
+        </div>
+
+        <!-- Tab menüsü -->
+        <div class="tab-bar">
+            <button class="tab active" data-tab="heritage" data-cam="face">Miras</button>
+            <button class="tab" data-tab="face"     data-cam="face">Yüz</button>
+            <button class="tab" data-tab="hair"     data-cam="hair">Saç</button>
+            <button class="tab" data-tab="overlays" data-cam="hair">Detaylar</button>
+            <button class="tab" data-tab="eyes"     data-cam="face">Göz</button>
+            <button class="tab" data-tab="clothes"  data-cam="clothes">Kıyafet</button>
+            <button class="tab" data-tab="props"    data-cam="full">Aksesuar</button>
+        </div>
+
+        <!-- Tab içerikleri -->
+        <div class="tab-content" id="tab-heritage">
+            <h3 class="section-title">ANNE / BABA MİRASI</h3>
+            <div class="field-group">
+                <label>Anne Yüzü <span class="val-label" id="mother-val">0</span></label>
+                <input type="range" class="slider" id="mother" min="0" max="44" value="0"/>
+            </div>
+            <div class="field-group">
+                <label>Baba Yüzü <span class="val-label" id="father-val">0</span></label>
+                <input type="range" class="slider" id="father" min="0" max="44" value="0"/>
+            </div>
+            <div class="field-group">
+                <label>Yüz Şekli Karışımı <span class="val-label" id="shapeMix-val">50</span>%</label>
+                <input type="range" class="slider" id="shapeMix" min="0" max="100" value="50"/>
+            </div>
+            <div class="field-group">
+                <label>Ten Tonu Karışımı <span class="val-label" id="skinMix-val">50</span>%</label>
+                <input type="range" class="slider" id="skinMix" min="0" max="100" value="50"/>
+            </div>
+        </div>
+
+        <div class="tab-content hidden" id="tab-face">
+            <h3 class="section-title">YÜZ ÖZELLİKLERİ</h3>
+            <div id="face-features-list"></div>
+        </div>
+
+        <div class="tab-content hidden" id="tab-hair">
+            <h3 class="section-title">SAÇ</h3>
+            <div class="cycle-row">
+                <label>Saç Stili <span class="val-label" id="hair-val">0</span></label>
+                <div class="cycle-btns">
+                    <button class="cycle-btn" data-action="hair" data-dir="-1">‹</button>
+                    <button class="cycle-btn" data-action="hair" data-dir="1">›</button>
+                </div>
+            </div>
+            <div class="field-group">
+                <label>Saç Rengi <span class="val-label" id="hairColor-val">0</span></label>
+                <input type="range" class="slider" id="hairColor" min="0" max="63" value="0"/>
+            </div>
+            <div class="field-group">
+                <label>Röfle Rengi <span class="val-label" id="hairHighlight-val">0</span></label>
+                <input type="range" class="slider" id="hairHighlight" min="0" max="63" value="0"/>
+            </div>
+        </div>
+
+        <div class="tab-content hidden" id="tab-overlays">
+            <h3 class="section-title">YÜZ DETAYLARI</h3>
+            <div id="overlays-list"></div>
+        </div>
+
+        <div class="tab-content hidden" id="tab-eyes">
+            <h3 class="section-title">GÖZ RENGİ</h3>
+            <div class="field-group">
+                <label>Göz Rengi <span class="val-label" id="eyeColor-val">0</span></label>
+                <input type="range" class="slider" id="eyeColor" min="0" max="31" value="0"/>
+            </div>
+        </div>
+
+        <div class="tab-content hidden" id="tab-clothes">
+            <h3 class="section-title">KIYAFETLERİ</h3>
+            <div id="clothes-list"></div>
+        </div>
+
+        <div class="tab-content hidden" id="tab-props">
+            <h3 class="section-title">AKSESUARLAR</h3>
+            <div id="props-list"></div>
+        </div>
+
+        <!-- Hata mesajı -->
+        <div id="create-error-overlay" class="create-error hidden"></div>
+
+        <!-- Alt butonlar -->
+        <div class="appearance-footer">
+            <button class="btn-ghost" id="back-to-step1">← Geri</button>
+            <button class="btn-accent" id="confirm-appearance">Karakteri Oluştur ✓</button>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

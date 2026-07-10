@@ -1,0 +1,188 @@
+/* x_dealership - SHOWROOM düzeni
+   Ekranın ortası TAMAMEN ŞEFFAF — oyuncu 3D sahnedeki aracı görür.
+   Sol: dar liste sütunu. Sağ: detay kartı. Alt orta: bakiyeler.
+   Koyu/altın, sade, animasyonsuz (heavy RP). */
+
+.dlr-showroom {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;   /* orta boşluk tıklama yutmasın; paneller kendisi açar */
+}
+.dlr-showroom > * { pointer-events: all; }
+
+/* ── Sol üst: çıkış ── */
+.dlr-leave {
+    position: absolute;
+    top: 22px; left: 22px;
+    padding: 10px 18px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--text);
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transition: border-color 0.1s, color 0.1s;
+}
+.dlr-leave:hover { border-color: rgba(201,64,64,0.5); color: #e07070; }
+
+/* ── Sol sütun: dar liste ── */
+.dlr-left {
+    position: absolute;
+    top: 76px; left: 22px; bottom: 22px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.6);
+    padding: 12px;
+}
+.dlr-left-head { display: flex; flex-direction: column; gap: 2px; padding: 2px 2px 6px; }
+.dlr-shop-name { font-size: 13px; font-weight: 700; letter-spacing: 1px; color: var(--gold); }
+.dlr-shop-type { font-size: 10px; color: var(--text-dim); letter-spacing: 0.5px; }
+.dlr-balance-mini { font-size: 10px; color: var(--text-dim); letter-spacing: 0.3px; font-variant-numeric: tabular-nums; margin-top: 1px; }
+.dlr-balance-mini span { color: var(--text); font-weight: 600; }
+
+.dlr-input, .dlr-select {
+    width: 100%;
+    padding: 7px 10px;
+    font-family: inherit;
+    font-size: 12px;
+    color: var(--text);
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+}
+.dlr-input:focus, .dlr-select:focus { border-color: rgba(201,162,39,0.4); }
+.dlr-select option { background: #191c27; }
+.dlr-filter-row { display: flex; gap: 6px; }
+.dlr-filter-row .dlr-select { min-width: 0; }
+
+.dlr-list {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-right: 2px;
+}
+.dlr-list::-webkit-scrollbar { width: 4px; }
+.dlr-list::-webkit-scrollbar-thumb { background: var(--text-dim); border-radius: 2px; }
+
+.dlr-card {
+    padding: 9px 11px;
+    background: rgba(0,0,0,0.25);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex-shrink: 0;
+    transition: border-color 0.1s, background 0.1s;
+}
+.dlr-card:hover { border-color: rgba(201,162,39,0.4); background: rgba(255,255,255,0.03); }
+.dlr-card.selected { border-color: var(--gold); background: var(--gold-glow); }
+.dlr-card.soldout { opacity: 0.45; }
+
+.dlr-card-brand { font-size: 9px; letter-spacing: 1px; color: var(--text-dim); text-transform: uppercase; }
+.dlr-card-name  { font-size: 12px; font-weight: 700; color: var(--text); line-height: 1.2; }
+.dlr-card-row   { display: flex; align-items: baseline; justify-content: space-between; margin-top: 2px; }
+.dlr-card-price { font-size: 12px; font-weight: 700; color: var(--gold); font-variant-numeric: tabular-nums; }
+.dlr-card-stock { font-size: 8px; font-weight: 700; letter-spacing: 0.5px; padding: 1px 5px; border-radius: 3px;
+    color: var(--text-dim); border: 1px solid var(--border); }
+.dlr-card-stock.out { color: #e07070; border-color: rgba(201,64,64,0.4); }
+
+.dlr-detail-empty { color: var(--text-dim); font-size: 11px; text-align: center; margin-top: 30px; }
+
+/* ── Sağ sütun: detay kartı ── */
+.dlr-right {
+    position: absolute;
+    top: 76px; right: 22px;
+    width: 270px;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.6);
+    padding: 16px;
+}
+.dlr-right::-webkit-scrollbar { width: 4px; }
+.dlr-right::-webkit-scrollbar-thumb { background: var(--text-dim); border-radius: 2px; }
+
+.dlr-detail-brand { font-size: 10px; letter-spacing: 1.5px; color: var(--text-dim); text-transform: uppercase; }
+.dlr-detail-name  { font-size: 18px; font-weight: 700; color: var(--text); line-height: 1.2; }
+.dlr-detail-cat   { font-size: 10px; color: var(--gold); letter-spacing: 0.5px; }
+.dlr-detail-desc  { font-size: 11px; color: var(--text-dim); line-height: 1.5; }
+.dlr-detail-price { font-size: 24px; font-weight: 700; color: var(--gold); font-variant-numeric: tabular-nums; }
+.dlr-detail-stock { font-size: 11px; color: var(--text-dim); }
+.dlr-detail-stock.out { color: #e07070; font-weight: 700; }
+
+/* İstatistik barları (client Lua'dan gelen model verisi) */
+.dlr-stats { display: flex; flex-direction: column; gap: 7px; padding: 4px 0; }
+.dlr-stat-label { display: flex; justify-content: space-between; font-size: 10px; color: var(--text-dim); letter-spacing: 0.4px; }
+.dlr-stat-label b { color: var(--text); font-weight: 600; }
+.dlr-stat-bar { height: 5px; border-radius: 3px; background: rgba(0,0,0,0.45); overflow: hidden; }
+.dlr-stat-bar i { display: block; height: 100%; border-radius: 3px; background: var(--gold);
+    transition: width 0.25s ease; }
+
+/* Ödeme seçici */
+.dlr-pay-row { display: flex; gap: 6px; }
+.dlr-pay-btn {
+    flex: 1;
+    padding: 7px 0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    font-family: inherit;
+    color: var(--text-dim);
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: color 0.1s, border-color 0.1s, background 0.1s;
+}
+.dlr-pay-btn.active { color: var(--gold); border-color: rgba(201,162,39,0.5); background: var(--gold-glow); }
+
+.dlr-actions { display: flex; flex-direction: column; gap: 7px; margin-top: 4px; }
+.dlr-actions .btn { width: 100%; }
+.dlr-actions .btn:disabled { opacity: 0.4; cursor: default; }
+
+/* ── Alt orta: renk seçici ── */
+.dlr-bottom {
+    position: absolute;
+    bottom: 22px; left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    padding: 10px 16px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.dlr-color-row { display: flex; align-items: center; gap: 9px; }
+
+.dlr-color-swatch {
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.15);
+    cursor: pointer;
+    padding: 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    transition: border-color 0.12s, transform 0.12s;
+}
+.dlr-color-swatch:hover { transform: scale(1.12); }
+.dlr-color-swatch.selected { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold-glow), 0 2px 6px rgba(0,0,0,0.4); }

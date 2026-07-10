@@ -1,0 +1,1045 @@
+================================================================
+======== Log Rotated - 06.07.2026 00:00:00                      
+================================================================
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [26584] FXServer Starting - 06.07.2026 13:29:40        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 122 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[    c-scripting-core] Creating script environments for hardcap
+[           resources] Started resource hardcap
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qb-core
+[           resources] Started resource qb-core
+[           resources] Started resource menuv
+[    c-scripting-core] Creating script environments for qb-adminmenu
+[           resources] Started resource qb-adminmenu
+[    c-scripting-core] Creating script environments for qb-ambulancejob
+[           resources] Started resource qb-ambulancejob
+[           resources] Started resource qb-interior
+[    c-scripting-core] Creating script environments for qb-clothing
+[           resources] Started resource qb-clothing
+[    c-scripting-core] Creating script environments for qb-weathersync
+[           resources] Started resource qb-weathersync
+[    c-scripting-core] Creating script environments for qb-apartments
+[           resources] Started resource qb-apartments
+[    c-scripting-core] Creating script environments for qb-banking
+[           resources] Started resource qb-banking
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for qb-bankrobbery
+[           resources] Started resource qb-bankrobbery
+[    c-scripting-core] Creating script environments for qb-busjob
+[           resources] Started resource qb-busjob
+[    c-scripting-core] Creating script environments for qb-cityhall
+[           resources] Started resource qb-cityhall
+[    c-scripting-core] Creating script environments for qb-crafting
+[           resources] Started resource qb-crafting
+[           resources] Started resource qb-minigames
+[    c-scripting-core] Creating script environments for qb-crypto
+[           resources] Started resource qb-crypto
+[    c-scripting-core] Creating script environments for qb-diving
+[           resources] Started resource qb-diving
+[    c-scripting-core] Creating script environments for qb-doorlock
+[           resources] Started resource qb-doorlock
+[    c-scripting-core] Creating script environments for qb-drugs
+[           resources] Started resource qb-drugs
+[           resources] Started resource qb-target
+[    c-scripting-core] Creating script environments for qb-fuel
+[           resources] Started resource qb-fuel
+[    c-scripting-core] Creating script environments for qb-garages
+[           resources] Started resource qb-garages
+[    c-scripting-core] Creating script environments for qb-garbagejob
+[           resources] Started resource qb-garbagejob
+[    c-scripting-core] Creating script environments for qb-hotdogjob
+[           resources] Started resource qb-hotdogjob
+[    c-scripting-core] Creating script environments for qb-houserobbery
+[           resources] Started resource qb-houserobbery
+[    c-scripting-core] Creating script environments for qb-houses
+[           resources] Started resource qb-houses
+[    c-scripting-core] Creating script environments for qb-hud
+[           resources] Started resource qb-hud
+[           resources] Started resource qb-input
+[    c-scripting-core] Creating script environments for qb-jewelery
+[           resources] Started resource qb-jewelery
+[    c-scripting-core] Creating script environments for qb-lapraces
+[           resources] Started resource qb-lapraces
+[           resources] Started resource qb-loading
+[    c-scripting-core] Creating script environments for qb-management
+[           resources] Started resource qb-management
+[    c-scripting-core] Creating script environments for qb-mechanicjob
+[           resources] Started resource qb-mechanicjob
+[           resources] Started resource qb-menu
+[    c-scripting-core] Creating script environments for qb-spawn
+[           resources] Started resource qb-spawn
+[    c-scripting-core] Creating script environments for qb-multicharacter
+[           resources] Started resource qb-multicharacter
+[    c-scripting-core] Creating script environments for qb-newsjob
+[           resources] Started resource qb-newsjob
+[    c-scripting-core] Creating script environments for qb-pawnshop
+[           resources] Started resource qb-pawnshop
+[    c-scripting-core] Creating script environments for qb-phone
+[           resources] Started resource qb-phone
+[    c-scripting-core] Creating script environments for qb-policejob
+[           resources] Started resource qb-policejob
+[    c-scripting-core] Creating script environments for qb-prison
+[           resources] Started resource qb-prison
+[    c-scripting-core] Creating script environments for qb-radialmenu
+[           resources] Started resource qb-radialmenu
+[    c-scripting-core] Creating script environments for qb-recyclejob
+[           resources] Started resource qb-recyclejob
+[    c-scripting-core] Creating script environments for qb-scoreboard
+[           resources] Started resource qb-scoreboard
+[    c-scripting-core] Creating script environments for qb-scrapyard
+[           resources] Started resource qb-scrapyard
+[    c-scripting-core] Creating script environments for qb-shops
+[           resources] Started resource qb-shops
+[    c-scripting-core] Creating script environments for qb-smallresources
+[           resources] Started resource qb-smallresources
+[    c-scripting-core] Creating script environments for qb-storerobbery
+[           resources] Started resource qb-storerobbery
+[    c-scripting-core] Creating script environments for qb-streetraces
+[           resources] Started resource qb-streetraces
+[    c-scripting-core] Creating script environments for qb-taxijob
+[           resources] Started resource qb-taxijob
+[    c-scripting-core] Creating script environments for qb-towjob
+[           resources] Started resource qb-towjob
+[    c-scripting-core] Creating script environments for qb-truckrobbery
+[           resources] Started resource qb-truckrobbery
+[    c-scripting-core] Creating script environments for qb-vehiclekeys
+[           resources] Started resource qb-vehiclekeys
+[    c-scripting-core] Creating script environments for qb-vehiclesales
+[           resources] Started resource qb-vehiclesales
+[    c-scripting-core] Creating script environments for qb-vehicleshop
+[           resources] Started resource qb-vehicleshop
+[    c-scripting-core] Creating script environments for qb-vineyard
+[           resources] Started resource qb-vineyard
+[    c-scripting-core] Creating script environments for qb-weapons
+[           resources] Started resource qb-weapons
+[    c-scripting-core] Creating script environments for qb-weed
+[           resources] Started resource qb-weed
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for connectqueue
+[ script:connectqueue] QUEUE:  [connectqueue] Disabling hardcap 
+[           resources] Stopping resource hardcap
+[           resources] Started resource connectqueue
+[resources:gameconfig] Warning: could not find file `gameconfig.xml` (defined in fxmanifest.lua:8)
+[           resources] Started resource gameconfig (1 warning)
+[    c-scripting-core] Creating script environments for interact-sound
+[           resources] Started resource interact-sound
+[           resources] Started resource progressbar
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for yarn
+[           resources] Started resource yarn
+[    c-scripting-core] Creating script environments for webpack
+[           resources] Started resource webpack
+[    c-scripting-core] Creating script environments for screenshot-basic
+[           resources] Started resource screenshot-basic
+[ citizen-server-impl] Couldn't find resource category [voice].
+[resources:cc_irishpu] Asset cc_irishpub/ipub.ydr uses 17.5 MiB of physical memory.
+[           resources] Started resource cc_irishpub (1 warning)
+[           resources] Started resource dealer_map
+[           resources] Started resource ds_antique_bar
+[           resources] Started resource hospital_map
+[           resources] Started resource prison_canteen
+[resources:prison_mai] Asset prison_main/desertos_prison.ytd uses 30.5 MiB of physical memory.
+[           resources] Started resource prison_main (1 warning)
+[           resources] Started resource prison_meeting
+[           resources] Stopping resource qb-multicharacter
+[           resources] Stopping resource qb-spawn
+[ citizen-server-impl] Couldn't find resource qb-inventory.
+[           resources] Stopping resource qb-weapons
+[           resources] Stopping resource qb-vehiclekeys
+[           resources] Stopping resource qb-garages
+[           resources] Stopping resource qb-vehicleshop
+[                 cmd] No such command çakışma.
+[           resources] Stopping resource qb-houses
+[           resources] Stopping resource qb-apartments
+[                 cmd] No such command çakışma.
+[           resources] Stopping resource qb-management
+[    c-scripting-core] Creating script environments for project-auth
+[           resources] Started resource project-auth
+[    c-scripting-core] Creating script environments for project-multichar
+[           resources] Started resource project-multichar
+[    c-scripting-core] Creating script environments for project-rpchat
+[           resources] Started resource project-rpchat
+[    c-scripting-core] Creating script environments for project-spawn
+[           resources] Started resource project-spawn
+[           resources] Started resource project-world
+[    c-scripting-core] Creating script environments for x_admin
+[           resources] Started resource x_admin
+[    c-scripting-core] Creating script environments for x_core
+[           resources] Started resource x_core
+[    c-scripting-core] Creating script environments for x_animations
+[           resources] Started resource x_animations
+[    c-scripting-core] Creating script environments for x_economy
+[           resources] Started resource x_economy
+[    c-scripting-core] Creating script environments for x_ui
+[           resources] Started resource x_ui
+[           resources] Started resource x_notify
+[    c-scripting-core] Creating script environments for x_bank
+[           resources] Started resource x_bank
+[    c-scripting-core] Creating script environments for x_barber
+[           resources] Started resource x_barber
+[    c-scripting-core] Creating script environments for x_business
+[           resources] Started resource x_business
+[    c-scripting-core] Creating script environments for x_clothing
+[           resources] Started resource x_clothing
+[    c-scripting-core] Creating script environments for x_vehicle
+[           resources] Started resource x_vehicle
+[    c-scripting-core] Creating script environments for x_dealership
+[           resources] Started resource x_dealership
+[    c-scripting-core] Creating script environments for x_faction
+[           resources] Started resource x_faction
+[    c-scripting-core] Creating script environments for x_inventory
+[           resources] Started resource x_inventory
+[    c-scripting-core] Creating script environments for x_police
+[     script:x_police] [x_police] Polis sistemi aktif — görev: /gorev · MDC: /mdc · ihbar: /911
+[           resources] Started resource x_police
+[    c-scripting-core] Creating script environments for x_position
+[           resources] Started resource x_position
+[    c-scripting-core] Creating script environments for x_property
+[           resources] Started resource x_property
+[    c-scripting-core] Creating script environments for x_weapons
+[    script:x_weapons] [x_weapons] Usable items registered for all weapons
+[    script:x_weapons] [x_weapons] Started.
+[           resources] Started resource x_weapons
+[   script:mapmanager] Started map fivem-map-skater
+[           resources] Started resource fivem-map-skater
+[  script:x_inventory] [x_inventory] Grid inventory sistemi başlatıldı.
+[      script:oxmysql] [10.4.32-MariaDB] Database server connection established!
+[     script:x_barber] [x_barber][DEBUG] loadDbShops: DB'den 1 satır döndü
+[     script:x_barber] [x_barber][DEBUG] loadDbShops row -> id=dynamic_1205773 label=Hawick Barber isDynamic=true
+[     script:x_barber] [x_barber][DEBUG] loadDbShops: broadcast ediliyor, ActiveShops toplam=4
+[   script:x_clothing] [x_clothing] 2 dinamik kıyafet noktası yüklendi.
+[      script:x_admin] [x_admin] 0 açık/claimed report cache'e yüklendi.
+[      script:x_admin] [x_admin] Admin & Report System başlatıldı.
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://deprecated-m4zrxjd.users.cfx.re/
+[    script:x_faction] [x_faction] Örgüt sistemi hazır.
+[   script:x_property] [x_property] Mülk sistemi hazır.
+[ script:connectqueue] QUEUE: keremboi98[license:ac77be6ea4c2d1eb758d19056d5b764e34f1a140] was placed 1/1 in queue
+[ script:connectqueue] QUEUE: keremboi98[license:ac77be6ea4c2d1eb758d19056d5b764e34f1a140] is loading into the server
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[script:project-multi] [multichar] GetCharacters smf_id=1 type=number
+[script:project-multi] [multichar] GetCharacters dönen kayıt sayısı=1
+[script:project-multi]   -> slot=1 (number) isim=Michael
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] sync thread hitch warning: timer interval of 109 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 155 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 102 milliseconds
+[    script:x_vehicle] [x_vehicle] LOG spawn | uid=28 actor=Michael Salerno(SOL88590)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[    script:x_vehicle] SCRIPT ERROR: @x_vehicle/server/parking.lua:65: attempt to call a nil value (global 'GetVehicleNumberOfPassengers')
+[    script:x_vehicle] > isVehicleOccupied (@x_vehicle/server/parking.lua:65)
+[    script:x_vehicle] > checkVehiclePosition (@x_vehicle/server/parking.lua:323)
+[    script:x_vehicle] > fn (@x_vehicle/server/parking.lua:353)
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[    script:x_vehicle] [x_vehicle] requestVehicleInfo plate=LSUHV253
+[    script:x_vehicle] [x_vehicle] showVehicleInfo -> src=1 model=oracle owner=Michael Salerno
+[    script:x_weapons] [x_weapons] Equip called src=1 itemId=191
+[    script:x_weapons] [x_weapons] Equip meta check: uid=WPN-LS-J-4D-W hash=WEAPON_PISTOL id=8
+[    script:x_weapons] [x_weapons] LOG  action=weapon_equipped           uid=WPN-LS-J-4D-W         actor=Michael Salerno
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[    script:x_weapons] [x_weapons] Equip called src=1 itemId=161
+[    script:x_weapons] [x_weapons] Equip BLOCKED: already_equipped src=1
+[    script:x_weapons] [x_weapons] LOG  action=weapon_unequipped         uid=WPN-LS-J-4D-W         actor=Michael Salerno
+[    script:x_weapons] [x_weapons] Equip called src=1 itemId=161
+[    script:x_weapons] [x_weapons] Equip meta check: uid=WPN-LS-36E-9K-2ED hash=WEAPON_PISTOL id=9
+[    script:x_weapons] [x_weapons] LOG  action=weapon_equipped           uid=WPN-LS-36E-9K-2ED     actor=Michael Salerno
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[ script:qb-policejob] SCRIPT ERROR: @qb-policejob/server/evidence.lua:132: attempt to call a nil value (field 'GetItemByName')
+[    script:x_vehicle] [x_vehicle] requestVehicleInfo plate=LSUHV253
+[    script:x_vehicle] [x_vehicle] showVehicleInfo -> src=1 model=oracle owner=Michael Salerno
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] sync thread hitch warning: timer interval of 106 milliseconds
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": read tcp 10.0.15.49:33902->188.119.40.73:30120: read: connection reset by peer)
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": read tcp 10.0.16.190:58876->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.190:33060->188.119.40.73:30120: read: connection reset by peer)
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": read tcp 10.0.16.190:51578->188.119.40.73:30120: read: connection reset by peer (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.190:56342->188.119.40.73:30120: read: connection reset by peer)
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] network thread hitch warning: timer interval of 6272747 milliseconds
+[ citizen-server-impl] network thread hitch warning: timer interval of 451 milliseconds
+[ citizen-server-impl] sync thread hitch warning: timer interval of 6276826 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 6275061 milliseconds
+[              server] Error: Loop svMain seems hung! (last checkin 6278 seconds ago)
+[              server] Warning: svMain watchdog stack: x_business: event playerDropped <- root
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[    script:x_vehicle] [x_vehicle] entityRemoved: dış müdahaleyle silinen takipli araç temizlendi (uid=28 netId=19)
+[ citizen-server-impl] server thread hitch warning: timer interval of 743 milliseconds
+[      script:oxmysql] [10.4.32-MariaDB] x_vehicle took 537.0341ms to execute a query!
+[      script:oxmysql] INSERT INTO vehicle_parking
+[      script:oxmysql]     (vehicle_uid, plate, coords_x, coords_y, coords_z, heading, dimension,
+[      script:oxmysql]      parking_type, engine_health, body_health, tank_health, fuel_level, dirt_level,
+[      script:oxmysql]      is_spawned, save_reason, last_saved_at, updated_at)
+[      script:oxmysql]   VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,NOW(),NOW())
+[      script:oxmysql]   ON DUPLICATE KEY UPDATE
+[      script:oxmysql]     plate = VALUES(plate), coords_x = VALUES(coords_x), coords_y = VALUES(coords_y),
+[      script:oxmysql]     coords_z = VALUES(coords_z), heading = VALUES(heading), dimension = VALUES(dimension),
+[      script:oxmysql]     parking_type = VALUES(parking_type), engine_health = VALUES(engine_health),
+[      script:oxmysql]     body_health = VALUES(body_health), tank_health = VALUES(tank_health),
+[      script:oxmysql]     fuel_level = VALUES(fuel_level), dirt_level = VALUES(dirt_level),
+[      script:oxmysql]     is_spawned = VALUES(is_spawned), save_reason = VALUES(save_reason),
+[      script:oxmysql]     last_saved_at = NOW(), updated_at = NOW() [28,"LSUHV253",-27.56043815612793,-109.76702880859375,56.829345703125,142.4482421875,0,"world",1000,1000,1000,48.83975219726562,0.61662644147872,1,"player_disconnect"]
+[      script:oxmysql] [10.4.32-MariaDB] x_position took 549.2732ms to execute a query!
+[      script:oxmysql] INSERT INTO character_positions
+[      script:oxmysql]     (character_id, coords_x, coords_y, coords_z, heading, dimension,
+[      script:oxmysql]      interior_id, last_vehicle_id, last_vehicle_seat, is_dead,
+[      script:oxmysql]      save_reason, last_saved_at, updated_at)
+[      script:oxmysql]   VALUES (?,?,?,?,?,?,?,?,?,?,?,NOW(),NOW())
+[      script:oxmysql]   ON DUPLICATE KEY UPDATE
+[      script:oxmysql]     coords_x = VALUES(coords_x), coords_y = VALUES(coords_y), coords_z = VALUES(coords_z),
+[      script:oxmysql]     heading = VALUES(heading), dimension = VALUES(dimension),
+[      script:oxmysql]     interior_id = VALUES(interior_id), last_vehicle_id = VALUES(last_vehicle_id),
+[      script:oxmysql]     last_vehicle_seat = VALUES(last_vehicle_seat), is_dead = VALUES(is_dead),
+[      script:oxmysql]     save_reason = VALUES(save_reason), last_saved_at = NOW(), updated_at = NOW() ["SOL88590",-32.30768966674805,-107.53845977783203,57.25048828125,215.43309020996094,0,null,null,null,0,"disconnect"]
+[      script:oxmysql] [10.4.32-MariaDB] x_police took 548.3208ms to execute a query!
+[      script:oxmysql] UPDATE police_duty_log SET ended_at = NOW(), minutes = ?, end_reason = ? WHERE id = ? [231,"disconnect",1]
+[      script:oxmysql] [10.4.32-MariaDB] x_police took 548.3832ms to execute a query!
+[      script:oxmysql] INSERT INTO police_logs (log_type, action, actor_char_id, actor_name, target_char_id, target_name, details)
+[      script:oxmysql]           VALUES (?,?,?,?,?,?,?) ["duty","duty_end","SOL88590","Michael Salerno",null,null,"{\"minutes\":231,\"callsign\":\"1a\",\"reason\":\"disconnect\"}"]
+[      script:oxmysql] [10.4.32-MariaDB] x_inventory took 552.4871ms to execute a query!
+[      script:oxmysql] INSERT INTO inventory_items
+[      script:oxmysql]             (inventory_id, item_name, label, amount, weight, pos_x, pos_y, width, height, rotated, metadata, durability, unique_id)
+[      script:oxmysql]           VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?) [12,"weapon_pistol","Tabanca",1,2,1,6,3,2,0,"{\"serial_number\":\"LS-9MM-2026-000009\",\"caliber\":\"9mm\",\"weapon_label\":\"Pistol\",\"ammo_count\":15,\"durability\":99,\"weapon_id\":9,\"weapon_uid\":\"WPN-LS-36E-9K-2ED\",\"weapon_hash\":\"WEAPON_PISTOL\",\"serial_status\":\"clean\"}",null,"1783347818-2-6056"]
+[  script:x_inventory] [x_inventory] WithLock hata: @x_inventory/server/inventory.lua:154: attempt to index a nil value (field '?')
+[    script:x_weapons] [x_weapons] Bridge.AddWeaponItemToInventory failed src=1 item=weapon_pistol err=nil
+[    script:x_weapons] [x_weapons] LOG  action=player_dropped_with_weapon  uid=WPN-LS-36E-9K-2ED     actor=Michael Salerno
+[      script:oxmysql] [10.4.32-MariaDB] x_vehicle took 477.7599ms to execute a query!
+[      script:oxmysql] UPDATE vehicle_registry SET is_spawned = 0, spawned_by_character_id = NULL, active_net_id = NULL WHERE id = ? [28]
+[      script:oxmysql] [10.4.32-MariaDB] qb-crypto took 545.8522ms to execute a query!
+[      script:oxmysql] UPDATE crypto set worth = ?, history = ? where crypto = ? [1052,"[{\"PreviousWorth\":1044,\"NewWorth\":1048},{\"PreviousWorth\":1044,\"NewWorth\":1048},{\"PreviousWorth\":1044,\"NewWorth\":1048},{\"NewWorth\":1052,\"PreviousWorth\":1048}]","qbit"]
+[      script:oxmysql] [10.4.32-MariaDB] x_core took 228.0041ms to execute a query!
+[      script:oxmysql] INSERT INTO system_logs
+[      script:oxmysql]             (resource, action, actor_license, actor_character_id, actor_name,
+[      script:oxmysql]              target_character_id, target_name, old_state, new_state, details)
+[      script:oxmysql]           VALUES (?,?,?,?,?,?,?,?,?,?) ["x_weapons","player_dropped_with_weapon","license:ac77be6ea4c2d1eb758d19056d5b764e34f1a140","SOL88590","Michael Salerno",null,null,null,null,"{\"weaponId\":9,\"weaponUid\":\"WPN-LS-36E-9K-2ED\",\"durability\":99,\"ammo\":15}"]
+[      script:oxmysql] [10.4.32-MariaDB] x_core took 325.2397ms to execute a query!
+[      script:oxmysql] INSERT INTO system_logs
+[      script:oxmysql]             (resource, action, actor_license, actor_character_id, actor_name,
+[      script:oxmysql]              target_character_id, target_name, old_state, new_state, details)
+[      script:oxmysql]           VALUES (?,?,?,?,?,?,?,?,?,?) ["x_position","disconnect_save",null,null,null,"SOL88590",null,null,null,"{\"reason\":\"disconnect\"}"]
+[      script:oxmysql] [10.4.32-MariaDB] x_vehicle took 328.2272ms to execute a query!
+[      script:oxmysql] UPDATE vehicle_registry SET last_position = ?, last_saved_at = NOW() WHERE id = ? ["{\"x\":-27.56043815612793,\"y\":-109.76702880859375,\"z\":56.829345703125,\"dimension\":0,\"heading\":142.4482421875}",28]
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": read tcp 10.0.15.49:46732->188.119.40.73:30120: read: connection reset by peer)
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"bettercallkerem\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [21128] FXServer Starting - 06.07.2026 17:31:30        
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 122 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[    c-scripting-core] Creating script environments for hardcap
+[           resources] Started resource hardcap
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qb-core
+[           resources] Started resource qb-core
+[           resources] Started resource menuv
+[    c-scripting-core] Creating script environments for qb-adminmenu
+[           resources] Started resource qb-adminmenu
+[    c-scripting-core] Creating script environments for qb-ambulancejob
+[           resources] Started resource qb-ambulancejob
+[           resources] Started resource qb-interior
+[    c-scripting-core] Creating script environments for qb-clothing
+[           resources] Started resource qb-clothing
+[    c-scripting-core] Creating script environments for qb-weathersync
+[           resources] Started resource qb-weathersync
+[    c-scripting-core] Creating script environments for qb-apartments
+[           resources] Started resource qb-apartments
+[    c-scripting-core] Creating script environments for qb-banking
+[           resources] Started resource qb-banking
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for qb-bankrobbery
+[           resources] Started resource qb-bankrobbery
+[    c-scripting-core] Creating script environments for qb-busjob
+[           resources] Started resource qb-busjob
+[    c-scripting-core] Creating script environments for qb-cityhall
+[           resources] Started resource qb-cityhall
+[    c-scripting-core] Creating script environments for qb-crafting
+[           resources] Started resource qb-crafting
+[           resources] Started resource qb-minigames
+[    c-scripting-core] Creating script environments for qb-crypto
+[           resources] Started resource qb-crypto
+[    c-scripting-core] Creating script environments for qb-diving
+[           resources] Started resource qb-diving
+[    c-scripting-core] Creating script environments for qb-doorlock
+[           resources] Started resource qb-doorlock
+[    c-scripting-core] Creating script environments for qb-drugs
+[           resources] Started resource qb-drugs
+[           resources] Started resource qb-target
+[    c-scripting-core] Creating script environments for qb-fuel
+[           resources] Started resource qb-fuel
+[    c-scripting-core] Creating script environments for qb-garages
+[           resources] Started resource qb-garages
+[    c-scripting-core] Creating script environments for qb-garbagejob
+[           resources] Started resource qb-garbagejob
+[    c-scripting-core] Creating script environments for qb-hotdogjob
+[           resources] Started resource qb-hotdogjob
+[    c-scripting-core] Creating script environments for qb-houserobbery
+[           resources] Started resource qb-houserobbery
+[    c-scripting-core] Creating script environments for qb-houses
+[           resources] Started resource qb-houses
+[    c-scripting-core] Creating script environments for qb-hud
+[           resources] Started resource qb-hud
+[           resources] Started resource qb-input
+[    c-scripting-core] Creating script environments for qb-jewelery
+[           resources] Started resource qb-jewelery
+[    c-scripting-core] Creating script environments for qb-lapraces
+[           resources] Started resource qb-lapraces
+[           resources] Started resource qb-loading
+[    c-scripting-core] Creating script environments for qb-management
+[           resources] Started resource qb-management
+[    c-scripting-core] Creating script environments for qb-mechanicjob
+[           resources] Started resource qb-mechanicjob
+[           resources] Started resource qb-menu
+[    c-scripting-core] Creating script environments for qb-spawn
+[           resources] Started resource qb-spawn
+[    c-scripting-core] Creating script environments for qb-multicharacter
+[           resources] Started resource qb-multicharacter
+[    c-scripting-core] Creating script environments for qb-newsjob
+[           resources] Started resource qb-newsjob
+[    c-scripting-core] Creating script environments for qb-pawnshop
+[           resources] Started resource qb-pawnshop
+[    c-scripting-core] Creating script environments for qb-phone
+[           resources] Started resource qb-phone
+[    c-scripting-core] Creating script environments for qb-policejob
+[           resources] Started resource qb-policejob
+[    c-scripting-core] Creating script environments for qb-prison
+[           resources] Started resource qb-prison
+[    c-scripting-core] Creating script environments for qb-radialmenu
+[           resources] Started resource qb-radialmenu
+[    c-scripting-core] Creating script environments for qb-recyclejob
+[           resources] Started resource qb-recyclejob
+[    c-scripting-core] Creating script environments for qb-scoreboard
+[           resources] Started resource qb-scoreboard
+[    c-scripting-core] Creating script environments for qb-scrapyard
+[           resources] Started resource qb-scrapyard
+[    c-scripting-core] Creating script environments for qb-shops
+[           resources] Started resource qb-shops
+[    c-scripting-core] Creating script environments for qb-smallresources
+[           resources] Started resource qb-smallresources
+[    c-scripting-core] Creating script environments for qb-storerobbery
+[           resources] Started resource qb-storerobbery
+[    c-scripting-core] Creating script environments for qb-streetraces
+[           resources] Started resource qb-streetraces
+[    c-scripting-core] Creating script environments for qb-taxijob
+[           resources] Started resource qb-taxijob
+[    c-scripting-core] Creating script environments for qb-towjob
+[           resources] Started resource qb-towjob
+[    c-scripting-core] Creating script environments for qb-truckrobbery
+[           resources] Started resource qb-truckrobbery
+[    c-scripting-core] Creating script environments for qb-vehiclekeys
+[           resources] Started resource qb-vehiclekeys
+[    c-scripting-core] Creating script environments for qb-vehiclesales
+[           resources] Started resource qb-vehiclesales
+[    c-scripting-core] Creating script environments for qb-vehicleshop
+[           resources] Started resource qb-vehicleshop
+[    c-scripting-core] Creating script environments for qb-vineyard
+[           resources] Started resource qb-vineyard
+[    c-scripting-core] Creating script environments for qb-weapons
+[           resources] Started resource qb-weapons
+[    c-scripting-core] Creating script environments for qb-weed
+[           resources] Started resource qb-weed
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for connectqueue
+[ script:connectqueue] QUEUE:  [connectqueue] Disabling hardcap 
+[           resources] Stopping resource hardcap
+[           resources] Started resource connectqueue
+[resources:gameconfig] Warning: could not find file `gameconfig.xml` (defined in fxmanifest.lua:8)
+[           resources] Started resource gameconfig (1 warning)
+[    c-scripting-core] Creating script environments for interact-sound
+[           resources] Started resource interact-sound
+[           resources] Started resource progressbar
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for yarn
+[           resources] Started resource yarn
+[    c-scripting-core] Creating script environments for webpack
+[           resources] Started resource webpack
+[    c-scripting-core] Creating script environments for screenshot-basic
+[           resources] Started resource screenshot-basic
+[ citizen-server-impl] Couldn't find resource category [voice].
+[resources:cc_irishpu] Asset cc_irishpub/ipub.ydr uses 17.5 MiB of physical memory.
+[           resources] Started resource cc_irishpub (1 warning)
+[           resources] Started resource dealer_map
+[           resources] Started resource ds_antique_bar
+[           resources] Started resource hospital_map
+[           resources] Started resource prison_canteen
+[resources:prison_mai] Asset prison_main/desertos_prison.ytd uses 30.5 MiB of physical memory.
+[           resources] Started resource prison_main (1 warning)
+[           resources] Started resource prison_meeting
+[           resources] Stopping resource qb-multicharacter
+[           resources] Stopping resource qb-spawn
+[ citizen-server-impl] Couldn't find resource qb-inventory.
+[           resources] Stopping resource qb-weapons
+[           resources] Stopping resource qb-vehiclekeys
+[           resources] Stopping resource qb-garages
+[           resources] Stopping resource qb-vehicleshop
+[                 cmd] No such command çakışma.
+[           resources] Stopping resource qb-houses
+[           resources] Stopping resource qb-apartments
+[                 cmd] No such command çakışma.
+[           resources] Stopping resource qb-management
+[    c-scripting-core] Creating script environments for project-auth
+[           resources] Started resource project-auth
+[    c-scripting-core] Creating script environments for project-multichar
+[           resources] Started resource project-multichar
+[    c-scripting-core] Creating script environments for project-rpchat
+[           resources] Started resource project-rpchat
+[    c-scripting-core] Creating script environments for project-spawn
+[           resources] Started resource project-spawn
+[           resources] Started resource project-world
+[    c-scripting-core] Creating script environments for x_admin
+[           resources] Started resource x_admin
+[    c-scripting-core] Creating script environments for x_core
+[           resources] Started resource x_core
+[    c-scripting-core] Creating script environments for x_animations
+[           resources] Started resource x_animations
+[    c-scripting-core] Creating script environments for x_economy
+[           resources] Started resource x_economy
+[    c-scripting-core] Creating script environments for x_ui
+[           resources] Started resource x_ui
+[           resources] Started resource x_notify
+[    c-scripting-core] Creating script environments for x_bank
+[           resources] Started resource x_bank
+[    c-scripting-core] Creating script environments for x_barber
+[           resources] Started resource x_barber
+[    c-scripting-core] Creating script environments for x_business
+[           resources] Started resource x_business
+[    c-scripting-core] Creating script environments for x_clothing
+[           resources] Started resource x_clothing
+[    c-scripting-core] Creating script environments for x_vehicle
+[           resources] Started resource x_vehicle
+[    c-scripting-core] Creating script environments for x_dealership
+[           resources] Started resource x_dealership
+[    c-scripting-core] Creating script environments for x_faction
+[           resources] Started resource x_faction
+[    c-scripting-core] Creating script environments for x_inventory
+[           resources] Started resource x_inventory
+[    c-scripting-core] Creating script environments for x_police
+[     script:x_police] [x_police] Polis sistemi aktif — görev: /gorev · MDC: /mdc · ihbar: /911
+[           resources] Started resource x_police
+[    c-scripting-core] Creating script environments for x_position
+[           resources] Started resource x_position
+[    c-scripting-core] Creating script environments for x_property
+[           resources] Started resource x_property
+[    c-scripting-core] Creating script environments for x_weapons
+[    script:x_weapons] [x_weapons] Usable items registered for all weapons
+[    script:x_weapons] [x_weapons] Started.
+[           resources] Started resource x_weapons
+[   script:mapmanager] Started map fivem-map-hipster
+[           resources] Started resource fivem-map-hipster
+[      script:oxmysql] [10.4.32-MariaDB] Database server connection established!
+[   script:x_clothing] [x_clothing] 2 dinamik kıyafet noktası yüklendi.
+[     script:x_barber] [x_barber][DEBUG] loadDbShops: DB'den 1 satır döndü
+[     script:x_barber] [x_barber][DEBUG] loadDbShops row -> id=dynamic_1205773 label=Hawick Barber isDynamic=true
+[     script:x_barber] [x_barber][DEBUG] loadDbShops: broadcast ediliyor, ActiveShops toplam=4
+[      script:x_admin] [x_admin] 0 açık/claimed report cache'e yüklendi.
+[      script:x_admin] [x_admin] Admin & Report System başlatıldı.
+[  script:x_inventory] [x_inventory] Grid inventory sistemi başlatıldı.
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://deprecated-m4zrxjd.users.cfx.re/
+[    script:x_faction] [x_faction] Örgüt sistemi hazır.
+[   script:x_property] [x_property] Mülk sistemi hazır.
+[ script:connectqueue] QUEUE: keremboi98[license:ac77be6ea4c2d1eb758d19056d5b764e34f1a140] was placed 1/1 in queue
+[ script:connectqueue] QUEUE: keremboi98[license:ac77be6ea4c2d1eb758d19056d5b764e34f1a140] is loading into the server
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[script:project-multi] [multichar] GetCharacters smf_id=1 type=number
+[script:project-multi] [multichar] GetCharacters dönen kayıt sayısı=1
+[script:project-multi]   -> slot=1 (number) isim=Michael
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[         script:chat] keremboi98: greovde
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"bettercallkerem\",\"message\":\"Server restarting (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [5484] FXServer Starting - 06.07.2026 17:57:53         
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 122 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[    c-scripting-core] Creating script environments for mapmanager
+[           resources] Started resource mapmanager
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for sessionmanager
+[           resources] Started resource sessionmanager
+[   script:mapmanager] Started gametype Freeroam
+[           resources] Started resource basic-gamemode
+[    c-scripting-core] Creating script environments for hardcap
+[           resources] Started resource hardcap
+[    c-scripting-core] Creating script environments for baseevents
+[           resources] Started resource baseevents
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for qb-core
+[           resources] Started resource qb-core
+[           resources] Started resource menuv
+[    c-scripting-core] Creating script environments for qb-adminmenu
+[           resources] Started resource qb-adminmenu
+[    c-scripting-core] Creating script environments for qb-ambulancejob
+[           resources] Started resource qb-ambulancejob
+[           resources] Started resource qb-interior
+[    c-scripting-core] Creating script environments for qb-clothing
+[           resources] Started resource qb-clothing
+[    c-scripting-core] Creating script environments for qb-weathersync
+[           resources] Started resource qb-weathersync
+[    c-scripting-core] Creating script environments for qb-apartments
+[           resources] Started resource qb-apartments
+[    c-scripting-core] Creating script environments for qb-banking
+[           resources] Started resource qb-banking
+[    c-scripting-core] Creating script environments for PolyZone
+[           resources] Started resource PolyZone
+[    c-scripting-core] Creating script environments for qb-bankrobbery
+[           resources] Started resource qb-bankrobbery
+[    c-scripting-core] Creating script environments for qb-busjob
+[           resources] Started resource qb-busjob
+[    c-scripting-core] Creating script environments for qb-cityhall
+[           resources] Started resource qb-cityhall
+[    c-scripting-core] Creating script environments for qb-crafting
+[           resources] Started resource qb-crafting
+[           resources] Started resource qb-minigames
+[    c-scripting-core] Creating script environments for qb-crypto
+[           resources] Started resource qb-crypto
+[    c-scripting-core] Creating script environments for qb-diving
+[           resources] Started resource qb-diving
+[    c-scripting-core] Creating script environments for qb-doorlock
+[           resources] Started resource qb-doorlock
+[    c-scripting-core] Creating script environments for qb-drugs
+[           resources] Started resource qb-drugs
+[           resources] Started resource qb-target
+[    c-scripting-core] Creating script environments for qb-fuel
+[           resources] Started resource qb-fuel
+[    c-scripting-core] Creating script environments for qb-garages
+[           resources] Started resource qb-garages
+[    c-scripting-core] Creating script environments for qb-garbagejob
+[           resources] Started resource qb-garbagejob
+[    c-scripting-core] Creating script environments for qb-hotdogjob
+[           resources] Started resource qb-hotdogjob
+[    c-scripting-core] Creating script environments for qb-houserobbery
+[           resources] Started resource qb-houserobbery
+[    c-scripting-core] Creating script environments for qb-houses
+[           resources] Started resource qb-houses
+[    c-scripting-core] Creating script environments for qb-hud
+[           resources] Started resource qb-hud
+[           resources] Started resource qb-input
+[    c-scripting-core] Creating script environments for qb-jewelery
+[           resources] Started resource qb-jewelery
+[    c-scripting-core] Creating script environments for qb-lapraces
+[           resources] Started resource qb-lapraces
+[           resources] Started resource qb-loading
+[    c-scripting-core] Creating script environments for qb-management
+[           resources] Started resource qb-management
+[    c-scripting-core] Creating script environments for qb-mechanicjob
+[           resources] Started resource qb-mechanicjob
+[           resources] Started resource qb-menu
+[    c-scripting-core] Creating script environments for qb-spawn
+[           resources] Started resource qb-spawn
+[    c-scripting-core] Creating script environments for qb-multicharacter
+[           resources] Started resource qb-multicharacter
+[    c-scripting-core] Creating script environments for qb-newsjob
+[           resources] Started resource qb-newsjob
+[    c-scripting-core] Creating script environments for qb-pawnshop
+[           resources] Started resource qb-pawnshop
+[    c-scripting-core] Creating script environments for qb-phone
+[           resources] Started resource qb-phone
+[    c-scripting-core] Creating script environments for qb-policejob
+[           resources] Started resource qb-policejob
+[    c-scripting-core] Creating script environments for qb-prison
+[           resources] Started resource qb-prison
+[    c-scripting-core] Creating script environments for qb-radialmenu
+[           resources] Started resource qb-radialmenu
+[    c-scripting-core] Creating script environments for qb-recyclejob
+[           resources] Started resource qb-recyclejob
+[    c-scripting-core] Creating script environments for qb-scoreboard
+[           resources] Started resource qb-scoreboard
+[    c-scripting-core] Creating script environments for qb-scrapyard
+[           resources] Started resource qb-scrapyard
+[    c-scripting-core] Creating script environments for qb-shops
+[           resources] Started resource qb-shops
+[    c-scripting-core] Creating script environments for qb-smallresources
+[           resources] Started resource qb-smallresources
+[    c-scripting-core] Creating script environments for qb-storerobbery
+[           resources] Started resource qb-storerobbery
+[    c-scripting-core] Creating script environments for qb-streetraces
+[           resources] Started resource qb-streetraces
+[    c-scripting-core] Creating script environments for qb-taxijob
+[           resources] Started resource qb-taxijob
+[    c-scripting-core] Creating script environments for qb-towjob
+[           resources] Started resource qb-towjob
+[    c-scripting-core] Creating script environments for qb-truckrobbery
+[           resources] Started resource qb-truckrobbery
+[    c-scripting-core] Creating script environments for qb-vehiclekeys
+[           resources] Started resource qb-vehiclekeys
+[    c-scripting-core] Creating script environments for qb-vehiclesales
+[           resources] Started resource qb-vehiclesales
+[    c-scripting-core] Creating script environments for qb-vehicleshop
+[           resources] Started resource qb-vehicleshop
+[    c-scripting-core] Creating script environments for qb-vineyard
+[           resources] Started resource qb-vineyard
+[    c-scripting-core] Creating script environments for qb-weapons
+[           resources] Started resource qb-weapons
+[    c-scripting-core] Creating script environments for qb-weed
+[           resources] Started resource qb-weed
+[           resources] Started resource bob74_ipl
+[    c-scripting-core] Creating script environments for connectqueue
+[ script:connectqueue] QUEUE:  [connectqueue] Disabling hardcap 
+[           resources] Stopping resource hardcap
+[           resources] Started resource connectqueue
+[resources:gameconfig] Warning: could not find file `gameconfig.xml` (defined in fxmanifest.lua:8)
+[           resources] Started resource gameconfig (1 warning)
+[    c-scripting-core] Creating script environments for interact-sound
+[           resources] Started resource interact-sound
+[           resources] Started resource progressbar
+[           resources] Started resource safecracker
+[    c-scripting-core] Creating script environments for yarn
+[           resources] Started resource yarn
+[    c-scripting-core] Creating script environments for webpack
+[           resources] Started resource webpack
+[    c-scripting-core] Creating script environments for screenshot-basic
+[           resources] Started resource screenshot-basic
+[ citizen-server-impl] Couldn't find resource category [voice].
+[resources:cc_irishpu] Asset cc_irishpub/ipub.ydr uses 17.5 MiB of physical memory.
+[           resources] Started resource cc_irishpub (1 warning)
+[           resources] Started resource dealer_map
+[           resources] Started resource ds_antique_bar
+[           resources] Started resource hospital_map
+[           resources] Started resource prison_canteen
+[resources:prison_mai] Asset prison_main/desertos_prison.ytd uses 30.5 MiB of physical memory.
+[           resources] Started resource prison_main (1 warning)
+[           resources] Started resource prison_meeting
+[           resources] Stopping resource qb-multicharacter
+[           resources] Stopping resource qb-spawn
+[ citizen-server-impl] Couldn't find resource qb-inventory.
+[           resources] Stopping resource qb-weapons
+[           resources] Stopping resource qb-vehiclekeys
+[           resources] Stopping resource qb-garages
+[           resources] Stopping resource qb-vehicleshop
+[                 cmd] No such command çakışma.
+[           resources] Stopping resource qb-houses
+[           resources] Stopping resource qb-apartments
+[                 cmd] No such command çakışma.
+[           resources] Stopping resource qb-management
+[    c-scripting-core] Creating script environments for project-auth
+[           resources] Started resource project-auth
+[    c-scripting-core] Creating script environments for project-multichar
+[           resources] Started resource project-multichar
+[    c-scripting-core] Creating script environments for project-rpchat
+[           resources] Started resource project-rpchat
+[    c-scripting-core] Creating script environments for project-spawn
+[           resources] Started resource project-spawn
+[           resources] Started resource project-world
+[    c-scripting-core] Creating script environments for x_admin
+[           resources] Started resource x_admin
+[    c-scripting-core] Creating script environments for x_core
+[           resources] Started resource x_core
+[    c-scripting-core] Creating script environments for x_animations
+[           resources] Started resource x_animations
+[    c-scripting-core] Creating script environments for x_economy
+[           resources] Started resource x_economy
+[    c-scripting-core] Creating script environments for x_ui
+[           resources] Started resource x_ui
+[           resources] Started resource x_notify
+[    c-scripting-core] Creating script environments for x_bank
+[           resources] Started resource x_bank
+[    c-scripting-core] Creating script environments for x_barber
+[           resources] Started resource x_barber
+[    c-scripting-core] Creating script environments for x_business
+[           resources] Started resource x_business
+[    c-scripting-core] Creating script environments for x_clothing
+[           resources] Started resource x_clothing
+[    c-scripting-core] Creating script environments for x_vehicle
+[           resources] Started resource x_vehicle
+[    c-scripting-core] Creating script environments for x_dealership
+[           resources] Started resource x_dealership
+[    c-scripting-core] Creating script environments for x_faction
+[           resources] Started resource x_faction
+[    c-scripting-core] Creating script environments for x_inventory
+[           resources] Started resource x_inventory
+[    c-scripting-core] Creating script environments for x_police
+[     script:x_police] [x_police] Polis sistemi aktif — görev: /gorev · MDC: /mdc · ihbar: /911
+[           resources] Started resource x_police
+[    c-scripting-core] Creating script environments for x_position
+[           resources] Started resource x_position
+[    c-scripting-core] Creating script environments for x_property
+[           resources] Started resource x_property
+[    c-scripting-core] Creating script environments for x_weapons
+[    script:x_weapons] [x_weapons] Usable items registered for all weapons
+[    script:x_weapons] [x_weapons] Started.
+[           resources] Started resource x_weapons
+[   script:mapmanager] Started map fivem-map-hipster
+[           resources] Started resource fivem-map-hipster
+[      script:oxmysql] [10.4.32-MariaDB] Database server connection established!
+[   script:x_clothing] [x_clothing] 2 dinamik kıyafet noktası yüklendi.
+[     script:x_barber] [x_barber][DEBUG] loadDbShops: DB'den 1 satır döndü
+[     script:x_barber] [x_barber][DEBUG] loadDbShops row -> id=dynamic_1205773 label=Hawick Barber isDynamic=true
+[     script:x_barber] [x_barber][DEBUG] loadDbShops: broadcast ediliyor, ActiveShops toplam=4
+[      script:x_admin] [x_admin] 0 açık/claimed report cache'e yüklendi.
+[      script:x_admin] [x_admin] Admin & Report System başlatıldı.
+[  script:x_inventory] [x_inventory] Grid inventory sistemi başlatıldı.
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://deprecated-m4zrxjd.users.cfx.re/
+[   script:x_property] [x_property] Mülk sistemi hazır.
+[    script:x_faction] [x_faction] Örgüt sistemi hazır.
+[ script:connectqueue] QUEUE: keremboi98[license:ac77be6ea4c2d1eb758d19056d5b764e34f1a140] was placed 1/1 in queue
+[ script:connectqueue] QUEUE: keremboi98[license:ac77be6ea4c2d1eb758d19056d5b764e34f1a140] is loading into the server
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[script:project-multi] [multichar] GetCharacters smf_id=1 type=number
+[script:project-multi] [multichar] GetCharacters dönen kayıt sayısı=1
+[script:project-multi]   -> slot=1 (number) isim=Michael
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.190:56486->188.119.40.73:30120: read: connection reset by peer)
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.13.191:56328->188.119.40.73:30120: read: connection reset by peer (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.190:56186->188.119.40.73:30120: read: connection reset by peer (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] sync thread hitch warning: timer interval of 112 milliseconds
+[ citizen-server-impl] server thread hitch warning: timer interval of 160 milliseconds
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[      script:qb-core] [qb-core:LOG] keremboi98 PLAYER SAVED!
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": read tcp 10.0.16.191:60494->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.191:53478->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.191:47450->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": read tcp 10.0.16.190:42040->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.191:55706->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] sync thread hitch warning: timer interval of 104 milliseconds
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": read tcp 10.0.16.191:50786->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": read tcp 10.0.16.191:53300->188.119.40.73:30120: read: connection reset by peer)
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/info.json (Get "https://188.119.40.73:30120/info.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/dynamic.json (Get "https://188.119.40.73:30120/dynamic.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
+[ citizen-server-impl] Server list query returned an error: server request failed: server request failed for endpoint https://188.119.40.73:30120/players.json (Get "https://188.119.40.73:30120/players.json": context deadline exceeded (Client.Timeout exceeded while awaiting headers))
