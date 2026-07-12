@@ -1,9 +1,0 @@
-{
-  "version": 2,
-  "general": {
-    "serverName": "project5"
-  },
-  "server": {
-    "dataPath": "D:/FXServer/txData/QBCore_41639D.base/"
-  }
-}
