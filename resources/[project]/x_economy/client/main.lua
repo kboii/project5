@@ -1,0 +1,2 @@
+-- x_economy - Client
+-- Suanlik client-side mantigi yok; gelecekte UI veya ozel event'ler buraya eklenir.

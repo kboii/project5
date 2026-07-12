@@ -1,0 +1,2 @@
+-- Eğilme (crouch) sistemi kullanıcı isteğiyle tamamen kaldırıldı.
+-- Ctrl artık hiçbir şey yapmıyor; eğilme oyunda hiç olmamalı.

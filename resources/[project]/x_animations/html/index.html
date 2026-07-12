@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animasyonlar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="hidden">
+        <div class="panel" id="panel">
+
+            <!-- ── Header (sürükle tutacagi) ── -->
+            <div class="header" id="dragHandle">
+                <span class="header-title">ANİMASYONLAR</span>
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 16 16" fill="none">
+                        <circle cx="6.5" cy="6.5" r="4.5" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="10" y1="10" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <input id="searchInput" type="text" placeholder="Animasyon ara..." autocomplete="off" spellcheck="false">
+                </div>
+                <div class="header-right">
+                    <button class="hdr-btn" id="btnStopAnim" title="Animasyonu Durdur">
+                        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="3" width="10" height="10" rx="1.5"/></svg>
+                    </button>
+                    <button class="hdr-btn close-btn" id="btnClose" title="Kapat">
+                        <svg viewBox="0 0 16 16" fill="none"><line x1="3" y1="3" x2="13" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="3" x2="3" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ── Body ── -->
+            <div class="body">
+
+                <!-- Sidebar -->
+                <div class="sidebar" id="sidebar"></div>
+
+                <!-- Liste -->
+                <div class="list-wrap">
+                    <div class="list-header-row">
+                        <span class="lh-cat"></span>
+                        <span class="lh-name">Animasyon</span>
+                        <span class="lh-cmd">Komut</span>
+                        <span class="lh-bind">Tus</span>
+                        <span class="lh-fav"></span>
+                    </div>
+                    <div class="anim-list" id="animList"></div>
+                    <div class="list-empty hidden" id="listEmpty">Animasyon bulunamadi.</div>
+                </div>
+
+            </div>
+
+            <!-- ── Quick Bar ── -->
+            <div class="quick-bar">
+                <span class="quick-label">Hizli Animasyonlar</span>
+                <div class="quick-slots" id="quickSlots">
+                    <div class="quick-slot" data-slot="0"></div>
+                    <div class="quick-slot" data-slot="1"></div>
+                    <div class="quick-slot" data-slot="2"></div>
+                    <div class="quick-slot" data-slot="3"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
