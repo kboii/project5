@@ -1,0 +1,333 @@
+.app-instance#app-fishing {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: transparent;
+    backdrop-filter: none;
+    color: #f4f7fb;
+    font-family: Inter, Segoe UI, sans-serif;
+    z-index: 999;
+    pointer-events: none;
+}
+
+#app-fishing .fishing-panel {
+    width: min(860px, 94vw);
+    height: min(720px, 88vh);
+    max-height: 720px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: linear-gradient(145deg, rgba(15, 20, 34, 0.98), rgba(9, 12, 20, 0.98));
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+    padding: 18px;
+    gap: 12px;
+    pointer-events: all;
+    animation: fishingPanelIn 0.2s cubic-bezier(.2,.8,.2,1);
+}
+
+@keyframes fishingPanelIn {
+    from { opacity: 0; transform: translateY(8px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+#app-fishing .fishing-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+#app-fishing .fishing-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #7fe0ff;
+}
+
+#app-fishing .fishing-subtitle {
+    font-size: 0.84rem;
+    color: #8da2ba;
+    margin-top: 4px;
+}
+
+#app-fishing .fishing-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#app-fishing .fishing-tab,
+#app-fishing .fishing-close-btn {
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 999px;
+    padding: 8px 12px;
+    background: rgba(255,255,255,0.06);
+    color: #eaf3ff;
+    cursor: pointer;
+    font-size: 0.86rem;
+    transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+#app-fishing .fishing-tab:hover,
+#app-fishing .fishing-close-btn:hover {
+    transform: translateY(-1px);
+    background: rgba(127,224,255,0.12);
+    border-color: rgba(127,224,255,0.26);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+}
+
+#app-fishing .fishing-tab.active {
+    background: linear-gradient(90deg, rgba(13, 163, 240, 0.24), rgba(63, 228, 196, 0.18));
+    border-color: rgba(127, 224, 255, 0.38);
+    color: #95f2ff;
+}
+
+#app-fishing .fishing-close-btn {
+    color: #ffa9a9;
+}
+
+#app-fishing .fishing-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#app-fishing .fishing-view {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#app-fishing .fishing-section-title {
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #7fe0ff;
+}
+
+#app-fishing .fishing-shop-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#app-fishing .fishing-shop-category,
+#app-fishing .fishing-inventory-category {
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 999px;
+    padding: 7px 10px;
+    background: rgba(255,255,255,0.05);
+    color: #dfeaff;
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: all 0.16s ease;
+}
+
+#app-fishing .fishing-shop-category:hover,
+#app-fishing .fishing-shop-category.active,
+#app-fishing .fishing-inventory-category:hover,
+#app-fishing .fishing-inventory-category.active {
+    background: rgba(127,224,255,0.14);
+    border-color: rgba(127,224,255,0.3);
+    color: #96f3ff;
+    transform: translateY(-1px);
+}
+
+#app-fishing .fishing-shop-list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-right: 4px;
+}
+
+#app-fishing .fishing-shop-item {
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 12px;
+    background: rgba(255,255,255,0.04);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+    transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+
+#app-fishing .fishing-shop-item:hover {
+    transform: translateY(-2px);
+    border-color: rgba(127,224,255,0.28);
+    background: rgba(127,224,255,0.08);
+}
+
+#app-fishing .fishing-item-title {
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+#app-fishing .fishing-item-meta {
+    font-size: 0.9rem;
+    color: #9cb2ca;
+    margin-bottom: 8px;
+}
+
+#app-fishing .fishing-item-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#app-fishing .fishing-price {
+    font-weight: 700;
+    color: #ffe082;
+}
+
+#app-fishing .fishing-status-card {
+    flex: 1;
+    min-height: 0;
+    padding: 14px;
+    border: 1px solid rgba(127,224,255,0.22);
+    border-radius: 16px;
+    background: rgba(127,224,255,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#app-fishing .fishing-status-summary {
+    color: #dff7ff;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#app-fishing .fishing-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+#app-fishing .fishing-stat {
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    color: #9cb2ca;
+}
+
+#app-fishing .fishing-stat strong {
+    color: #ffffff;
+}
+
+#app-fishing .fishing-fish-card {
+    border: 1px solid rgba(127,224,255,0.28);
+    border-radius: 16px;
+    padding: 12px;
+    background: rgba(127,224,255,0.12);
+}
+
+#app-fishing .fishing-game-area {
+    position: relative;
+    flex: 1;
+    min-height: 220px;
+    border: 1px solid rgba(127,224,255,0.24);
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(180deg, rgba(18, 73, 95, 0.9), rgba(12, 24, 34, 0.95));
+}
+
+#app-fishing .fishing-water {
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0 2px, transparent 2px 24px);
+    opacity: 0.25;
+}
+
+#app-fishing .fishing-status-text {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    font-size: 0.95rem;
+    color: #8be9fd;
+    z-index: 3;
+}
+
+#app-fishing .fishing-timer {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 0.95rem;
+    color: #ffdd57;
+    z-index: 3;
+}
+
+#app-fishing .fishing-fish-sprite {
+    position: absolute;
+    top: 64px;
+    left: 10%;
+    transform: translateX(-50%);
+    font-size: 2.1rem;
+    z-index: 2;
+}
+
+#app-fishing .fishing-hook-sprite {
+    position: absolute;
+    top: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.9rem;
+    color: #fff;
+    z-index: 2;
+}
+
+#app-fishing .fishing-action-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#app-fishing .fishing-action-row .btn {
+    flex: 1 1 0;
+    min-width: 120px;
+}
+
+#app-fishing .fishing-feedback {
+    padding: 10px 12px;
+    border-radius: 12px;
+    color: #8be9fd;
+    background: rgba(139,233,253,0.1);
+    border: 1px solid rgba(139,233,253,0.22);
+}
+
+#app-fishing .fishing-empty {
+    color: #8da2ba;
+    padding: 10px 0;
+}
+
+#app-fishing .fishing-inventory-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.08);
+    color: #97f3ff;
+    font-size: 0.78rem;
+}

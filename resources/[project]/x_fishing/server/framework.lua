@@ -188,15 +188,26 @@ function Framework.RemoveItem(source, itemName, amount)
 end
 
 function Framework.Notify(source, title, message, type)
-    if exports['x_notify'] and exports['x_notify'].Notify then
-        exports['x_notify']:Notify(message, type or 'info', 4000)
-        return
+    local ok, xNotify = pcall(function() return exports['x_notify'] end)
+    if ok and xNotify then
+        local okNotify, notifyFn = pcall(function() return xNotify.Notify end)
+        if okNotify and type(notifyFn) == 'function' then
+            local okCall = pcall(function() return notifyFn(message, type or 'info', 4000) end)
+            if okCall then return end
+        end
+
+        local okSend, sendFn = pcall(function() return xNotify.SendNotification end)
+        if okSend and type(sendFn) == 'function' then
+            local okCall = pcall(function() return sendFn({ title = title, text = message, type = type or 'info' }) end)
+            if okCall then return end
+        end
     end
-    if exports['x_notify'] and exports['x_notify'].SendNotification then
-        exports['x_notify']:SendNotification({ title = title, text = message, type = type or 'info' })
-        return
+
+    if source and source ~= 0 then
+        TriggerClientEvent('chat:addMessage', source, { args = { title or '[Fishing]', message or '' } })
+    else
+        print(('[Fishing] %s: %s'):format(tostring(title or 'Info'), tostring(message or '')))
     end
-    TriggerClientEvent('chat:addMessage', source, { args = { title or '[Fishing]', message or '' } })
 end
 
 -- Expose as global for FiveM script loading style

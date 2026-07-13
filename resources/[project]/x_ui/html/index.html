@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="apps/phone/style.css" />
     <link rel="stylesheet" href="apps/scoreboard/style.css" />
     <link rel="stylesheet" href="apps/tattoo/style.css" />
+    <link rel="stylesheet" href="apps/fishing/style.css" />
 </head>
 <body>
 
@@ -324,6 +325,96 @@
     </div>
 
     <!-- ══════════════════════════════════════════════════════════════════════
+         x_fishing — bkz. apps/fishing/app.js. Balıkçılık mağazası, durum ve
+         minigame akışlarını ortak x_ui host üzerinden açar.
+         ══════════════════════════════════════════════════════════════════════ -->
+    <div id="app-fishing" class="app-instance hidden">
+        <div class="fishing-panel">
+            <div class="fishing-header">
+                <div>
+                    <div class="fishing-title">Balıkçılık Merkezi</div>
+                    <div class="fishing-subtitle">Mağaza • Durum • Avlanma</div>
+                </div>
+                <div class="fishing-header-actions">
+                    <button class="fishing-tab active" data-tab="shop" aria-pressed="true">Mağaza</button>
+                    <button class="fishing-tab" data-tab="status" aria-pressed="false">Durum</button>
+                    <button class="fishing-tab" data-tab="inventory" aria-pressed="false">Envanter</button>
+                    <button class="fishing-tab" data-tab="game" aria-pressed="false">Avlanma</button>
+                    <button id="fishingCloseBtn" class="fishing-close-btn">Kapat</button>
+                </div>
+            </div>
+
+            <div class="fishing-body">
+                <div id="fishingShopView" class="fishing-view">
+                    <div class="fishing-section-title">Kampanya Ürünleri</div>
+                    <div class="fishing-shop-categories" role="tablist" aria-label="Mağaza kategorileri">
+                        <button class="fishing-shop-category active" data-category="">Tümü</button>
+                        <button class="fishing-shop-category" data-category="bait">Yemler</button>
+                        <button class="fishing-shop-category" data-category="rod">Oltalar</button>
+                        <button class="fishing-shop-category" data-category="reel">Makaralar</button>
+                        <button class="fishing-shop-category" data-category="line">Misinalar</button>
+                        <button class="fishing-shop-category" data-category="hook">Kancalar</button>
+                        <button class="fishing-shop-category" data-category="kit">Kitler</button>
+                    </div>
+                    <div id="fishingShopList" class="fishing-shop-list"></div>
+                </div>
+
+                <div id="fishingStatusView" class="fishing-view hidden">
+                    <div class="fishing-status-card">
+                        <div class="fishing-section-title">Durum Özeti</div>
+                        <div id="fishingStatusSummary" class="fishing-status-summary">Yükleniyor…</div>
+                        <div class="fishing-stat-grid">
+                            <div class="fishing-stat"><span>Seviye</span><strong id="fishingLevelStat">—</strong></div>
+                            <div class="fishing-stat"><span>XP</span><strong id="fishingXpStat">—</strong></div>
+                            <div class="fishing-stat"><span>Tür</span><strong id="fishingSpeciesStat">—</strong></div>
+                            <div class="fishing-stat"><span>Toplam</span><strong id="fishingTotalStat">—</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="fishingInventoryView" class="fishing-view hidden">
+                    <div class="fishing-section-title">Envanter</div>
+                    <div class="fishing-shop-categories" role="tablist" aria-label="Envanter kategorileri">
+                        <button class="fishing-inventory-category active" data-category="">Tümü</button>
+                        <button class="fishing-inventory-category" data-category="bait">Yemler</button>
+                        <button class="fishing-inventory-category" data-category="rod">Oltalar</button>
+                        <button class="fishing-inventory-category" data-category="reel">Makaralar</button>
+                        <button class="fishing-inventory-category" data-category="line">Misinalar</button>
+                        <button class="fishing-inventory-category" data-category="hook">Kancalar</button>
+                        <button class="fishing-inventory-category" data-category="kit">Kitler</button>
+                    </div>
+                    <div id="fishingInventoryList" class="fishing-shop-list"></div>
+                </div>
+
+                <div id="fishingGameView" class="fishing-view hidden">
+                    <div class="fishing-section-title">Avlanma Alanı</div>
+                    <div id="fishingFishCard" class="fishing-fish-card hidden">
+                        <div id="fishingFishName" class="fishing-item-title"></div>
+                        <div id="fishingFishMeta" class="fishing-item-meta"></div>
+                    </div>
+                    <div id="fishingGameArea" class="fishing-game-area hidden">
+                        <div id="fishingStatusText" class="fishing-status-text">Hazır</div>
+                        <div id="fishingTimerText" class="fishing-timer">0.0s</div>
+                        <div class="fishing-water"></div>
+                        <div id="fishingFishSprite" class="fishing-fish-sprite">◄</div>
+                        <div id="fishingHookSprite" class="fishing-hook-sprite">∣</div>
+                    </div>
+                    <div class="fishing-action-row">
+                        <button id="fishingStartBtn" class="btn btn-primary">Avlanmaya Başla</button>
+                        <button id="fishingShopBtn" class="btn btn-secondary">Mağaza</button>
+                        <button id="fishingStatusBtn" class="btn btn-secondary">Durum</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="fishingFeedback" class="fishing-feedback hidden"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="apps/fishing/app.js"></script>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
          x_bank — bkz. apps/bank/app.js. Kategori/slider metaforu yerine sol
          sekme listesi (aynı .sidebar/.cat-item class'ları, "kategori" yerine
          "işlem" anlamıyla yeniden kullanılıyor) + sağda o sekmenin içeriği.
@@ -623,6 +714,33 @@
          Buton görünürlüğü panel/ekran verisindeki viewerPerms'e göre; asıl
          yetki kararı her aksiyonda server'da (x_faction/server/management.lua).
          ══════════════════════════════════════════════════════════════════════ -->
+    <div id="app-fishing" class="app-instance hidden">
+        <div class="fishing-panel">
+            <div class="fishing-toolbar">
+                <div class="header-title">Balıkçılık</div>
+                <div>
+                    <button id="fishingShopBtn">Mağaza</button>
+                    <button id="fishingStatusBtn">Durum</button>
+                    <button id="fishingCloseBtn">Kapat</button>
+                </div>
+            </div>
+            <div id="fishingShopList"></div>
+            <div id="fishingFishCard" class="fishing-fish-card hidden">
+                <div id="fishingFishName" class="fishing-item-title"></div>
+                <div id="fishingFishMeta" class="fishing-item-meta"></div>
+            </div>
+            <div id="fishingGameArea" class="fishing-game-area hidden">
+                <div id="fishingStatusText" class="fishing-status-text">Hazır</div>
+                <div id="fishingTimerText" class="fishing-timer">0.0s</div>
+                <div class="fishing-water"></div>
+                <div id="fishingFishSprite" class="fishing-fish-sprite">◄</div>
+                <div id="fishingHookSprite" class="fishing-hook-sprite">∣</div>
+            </div>
+            <button id="fishingStartBtn" class="btn btn-primary" style="margin-top: 12px;">Avlanmaya Başla</button>
+            <div id="fishingFeedback" class="hidden"></div>
+        </div>
+    </div>
+
     <div id="app-faction" class="app-instance hidden">
 
         <!-- Seçim ekranı: 2+ faction adayı olduğunda (/faction komutu) -->
@@ -928,5 +1046,24 @@
 <script src="apps/phone/app.js"></script>
 <script src="apps/scoreboard/app.js"></script>
 <script src="apps/tattoo/app.js"></script>
+    <div id="app-fishing" class="app-instance hidden">
+        <div class="fishing-panel">
+            <div class="fishing-toolbar">
+                <div class="header-title">Balıkçılık</div>
+                <div>
+                    <button id="fishingShopBtn">Mağaza</button>
+                    <button id="fishingStatusBtn">Durum</button>
+                    <button id="fishingCloseBtn">Kapat</button>
+                </div>
+            </div>
+            <div id="fishingShopList"></div>
+            <div id="fishingFishCard" class="fishing-fish-card hidden">
+                <div id="fishingFishName" class="fishing-item-title"></div>
+                <div id="fishingFishMeta" class="fishing-item-meta"></div>
+            </div>
+            <button id="fishingStartBtn" class="btn btn-primary" style="margin-top: 12px;">Avlanmaya Başla</button>
+            <div id="fishingFeedback" class="hidden"></div>
+        </div>
+    </div>
 </body>
 </html>

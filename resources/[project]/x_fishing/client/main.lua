@@ -1,6 +1,21 @@
 -- Simple client-side skeleton for x_fishing
 -- Responsible for issuing cast attempts and requesting minigame UI from x_ui
 
+local function GetNearestRegion()
+  if not Regions then return nil end
+  local ped = PlayerPedId()
+  local px, py, pz = table.unpack(GetEntityCoords(ped))
+  local bestDist = math.huge
+  local best = nil
+  for k, r in pairs(Regions) do
+    local dx = px - r.x
+    local dy = py - r.y
+    local d = math.sqrt(dx*dx + dy*dy)
+    if d < bestDist then bestDist = d; best = r end
+  end
+  return best, bestDist
+end
+
 RegisterCommand('xfish_cast', function(source, args, raw)
   -- Backwards-compat test: directly ask server to open a minigame with a given fish
   local sample = {
@@ -58,7 +73,17 @@ RegisterCommand('balik', function(source, args, raw)
   elseif sub == 'magaza' then
     -- Open fishing app NUI shop view
     if exports[Config.XUIResource] and exports[Config.XUIResource].OpenApp then
-      exports[Config.XUIResource]:OpenApp('fishing', { type = 'shop' })
+      local inventory = {
+        worm = { label = 'Solucan', category = 'bait', description = 'Ekipman listende mevcut.', amount = 2, item = 'worm' },
+        bamboo_rod = { label = 'Bambu Olta', category = 'rod', description = 'Ekipman listende mevcut.', amount = 1, item = 'bamboo_rod' },
+        basic_reel = { label = 'Ucuz Makara', category = 'reel', description = 'Ekipman listende mevcut.', amount = 1, item = 'basic_reel' },
+      }
+      exports[Config.XUIResource]:OpenApp('fishing', {
+        type = 'openShop',
+        items = Config.ShopItems and Config.ShopItems or {},
+        inventory = inventory,
+        message = 'Balıkçılık mağazası açıldı.'
+      })
     else
       TriggerEvent('chat:addMessage', { args = { '^5Balıkçılık', 'UI yüklenemedi: x_ui export mevcut değil.' } })
     end
@@ -95,7 +120,17 @@ end)
 RegisterNetEvent('x_fishing:openShopUI')
 AddEventHandler('x_fishing:openShopUI', function()
   if exports[Config.XUIResource] and exports[Config.XUIResource].OpenApp then
-    exports[Config.XUIResource]:OpenApp('fishing', { type = 'shop' })
+    local inventory = {
+      worm = { label = 'Solucan', category = 'bait', description = 'Ekipman listende mevcut.', amount = 2, item = 'worm' },
+      bamboo_rod = { label = 'Bambu Olta', category = 'rod', description = 'Ekipman listende mevcut.', amount = 1, item = 'bamboo_rod' },
+      basic_reel = { label = 'Ucuz Makara', category = 'reel', description = 'Ekipman listende mevcut.', amount = 1, item = 'basic_reel' },
+    }
+    exports[Config.XUIResource]:OpenApp('fishing', {
+      type = 'openShop',
+      items = Config.ShopItems and Config.ShopItems or {},
+      inventory = inventory,
+      message = 'Balıkçılık mağazası açıldı.'
+    })
   else
     TriggerEvent('chat:addMessage', { args = { '^5Balıkçılık', 'UI yüklenemedi: x_ui export mevcut değil.' } })
   end
@@ -146,20 +181,135 @@ end)
 -- Listen for server telling client to open minigame. The actual UI is hosted under x_ui resource.
 RegisterNetEvent('x_fishing:openMinigame')
 AddEventHandler('x_fishing:openMinigame', function(fishData)
-  -- Try to use x_ui export function if available. If x_ui doesn't implement, fallback to sending raw NUI (not expected as per project rules).
   local success, err = pcall(function()
     if exports[Config.XUIResource] and exports[Config.XUIResource].OpenApp then
-      exports[Config.XUIResource]:OpenApp('fishing', fishData)
+      exports[Config.XUIResource]:OpenApp('fishing', {
+        type = 'openMinigame',
+        data = fishData,
+      })
     else
       TriggerEvent('chat:addMessage', { args = { '^5Balıkçılık', 'UI yüklenemedi: x_ui export mevcut değil.' } })
     end
   end)
   if not success then
     print('x_fishing: failed to open minigame via x_ui export - ' .. tostring(err))
-    -- As a last resort, send raw NUI message to resource owning NUI (not preferred)
-    -- SendNUIMessage({type = 'x_fishing_open', data = fishData})
   end
 end)
+
+-- Client-side state for selected loadout
+SelectedLoadout = SelectedLoadout or { bait = '', rod = '' }
+FishingNpcEntities = FishingNpcEntities or {}
+
+local function RequestNpcModel(modelHash)
+  if not modelHash then return false end
+  RequestModel(modelHash)
+  local attempts = 0
+  while not HasModelLoaded(modelHash) and attempts < 50 do
+    Wait(10)
+    attempts = attempts + 1
+  end
+  return HasModelLoaded(modelHash)
+end
+
+local function SpawnFishingNpc(region)
+  if not region or not region.npc then return nil end
+  local npcCfg = region.npc
+  local modelHash = GetHashKey(npcCfg.model or 's_m_y_fisher_01')
+  if not RequestNpcModel(modelHash) then return nil end
+
+  local ped = CreatePed(4, modelHash, npcCfg.x, npcCfg.y, npcCfg.z, npcCfg.h or 0.0, false, true)
+  if not ped or ped == 0 then return nil end
+  SetEntityAsMissionEntity(ped, true, true)
+  SetBlockingOfNonTemporaryEvents(ped, true)
+  SetPedCanBeTargetted(ped, false)
+  SetPedCanRagdoll(ped, false)
+  FreezeEntityPosition(ped, true)
+  SetEntityInvincible(ped, true)
+  if npcCfg.scenario then
+    TaskStartScenarioInPlace(ped, npcCfg.scenario, 0, true)
+  end
+  return ped
+end
+
+local function CreateFishingNpcs()
+  if not Regions then return end
+  for regionId, region in pairs(Regions) do
+    if not FishingNpcEntities[regionId] then
+      local ped = SpawnFishingNpc(region)
+      if ped then
+        FishingNpcEntities[regionId] = ped
+      end
+    end
+  end
+
+  if Config and Config.ShopNPC then
+    local shopModel = GetHashKey(Config.ShopNPC.model or 's_m_y_fisher_01')
+    if RequestNpcModel(shopModel) then
+      local shopPed = CreatePed(4, shopModel, Config.ShopNPC.x, Config.ShopNPC.y, Config.ShopNPC.z, Config.ShopNPC.h or 0.0, false, true)
+      if shopPed and shopPed ~= 0 then
+        SetEntityAsMissionEntity(shopPed, true, true)
+        SetBlockingOfNonTemporaryEvents(shopPed, true)
+        SetPedCanBeTargetted(shopPed, false)
+        FreezeEntityPosition(shopPed, true)
+        SetEntityInvincible(shopPed, true)
+        if Config.ShopNPC.scenario then
+          TaskStartScenarioInPlace(shopPed, Config.ShopNPC.scenario, 0, true)
+        end
+        FishingNpcEntities.shop = shopPed
+      end
+    end
+  end
+end
+
+local function StartFishingInteractions()
+  Citizen.CreateThread(function()
+    while true do
+      local ped = PlayerPedId()
+      local px, py, pz = table.unpack(GetEntityCoords(ped))
+      local target = nil
+      local targetType = nil
+      local targetDist = math.huge
+
+      if Config and Config.ShopNPC then
+        local shopDist = Vdist(px, py, pz, Config.ShopNPC.x, Config.ShopNPC.y, Config.ShopNPC.z)
+        local shopRadius = (Config.ShopInteractionRadius or 10.0)
+        if shopDist <= shopRadius and shopDist < targetDist then
+          target = Config.ShopNPC
+          targetType = 'shop'
+          targetDist = shopDist
+        end
+      end
+
+      if not target and Regions then
+        for _, region in pairs(Regions) do
+          local dist = Vdist(px, py, pz, region.x, region.y, region.z)
+          local proximity = math.max(18.0, math.min(40.0, (region.radius or 200.0) * (Config and Config.RegionInteractionRadiusMultiplier or 0.04)))
+          if dist <= proximity and dist < targetDist then
+            target = region
+            targetType = 'region'
+            targetDist = dist
+          end
+        end
+      end
+
+      if target then
+        local prompt = targetType == 'shop' and (target.prompt or 'E ile mağazaya gir') or (target.prompt or 'E ile balık tut')
+        local markerZ = targetType == 'shop' and (target.z or Config.ShopNPC.z) or (target.z or 0.0)
+        DrawMarker(1, target.x, target.y, markerZ - 0.95, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.2, 1.2, 0.7, 15, 180, 150, 120, false, true, 2, false, nil, nil, false)
+        DrawText3D(target.x, target.y, markerZ + 0.95, prompt)
+        if IsControlJustReleased(0, 38) then
+          if targetType == 'shop' then
+            TriggerEvent('x_fishing:openShopUI')
+          else
+            TriggerEvent('x_fishing:startCommandCast')
+          end
+        end
+      end
+
+      Wait(0)
+    end
+  end)
+end
 
 -- For debugging: print message when script loads
 Citizen.CreateThread(function()
@@ -187,13 +337,14 @@ Citizen.CreateThread(function()
     end
   end
 
-  -- Create region blips
+  -- Create region blips and spawn NPCs
   if Regions then
     for k, r in pairs(Regions) do
       local blip = AddBlipForCoord(r.x, r.y, r.z)
-      SetBlipSprite(blip, 68)
-      SetBlipColour(blip, 3)
-      SetBlipScale(blip, 0.6)
+      local blipCfg = r.blip or {}
+      SetBlipSprite(blip, blipCfg.sprite or 68)
+      SetBlipColour(blip, blipCfg.color or 3)
+      SetBlipScale(blip, blipCfg.scale or 0.6)
       SetBlipAsShortRange(blip, true)
       BeginTextCommandSetBlipName('STRING')
       AddTextComponentSubstringPlayerName('Balık Bölgesi — ' .. (r.label or k))
@@ -201,55 +352,19 @@ Citizen.CreateThread(function()
     end
   end
 
-  -- Info text and marker loop (3D text when near regions)
-  Citizen.CreateThread(function()
-    local notified = {}
-    while true do
-      local ped = PlayerPedId()
-      local px,py,pz = table.unpack(GetEntityCoords(ped))
-      local sleep = 800
-      if Regions then
-        for k, r in pairs(Regions) do
-          local dist = Vdist(px,py,pz, r.x, r.y, r.z)
-          if dist < 200.0 then
-            sleep = 200
-            -- draw simple marker near center
-            if dist < 60.0 then
-              DrawMarker(1, r.x, r.y, r.z - 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.5, 0, 120, 180, 120, false, true, 2, false, nil, nil, false)
-            end
-            if dist < 8.0 then
-              DrawText3D(r.x, r.y, r.z + 0.5, r.label .. '/balik tut ile avlan')
-              -- notify once when entering
-              if not notified[k] then
-                notified[k] = true
-                if exports['x_notify'] and exports['x_notify'].SendNotification then
-                  exports['x_notify']:SendNotification({ title = 'Balıkçılık', text = 'Bölge: ' .. (r.label or k) .. ' — /balik tut', type = 'info' })
-                else
-                  TriggerEvent('chat:addMessage', { args = { 'Balıkçılık', 'Bölge: ' .. (r.label or k) .. ' — /balik tut' } })
-                end
-              end
-            else
-              -- reset notification when leaving
-              if notified[k] and dist > 12.0 then notified[k] = false end
-            end
-          end
-        end
-      end
-      Wait(sleep)
-    end
-  end)
 end)
 
 -- DrawText3D helper
 function DrawText3D(x,y,z, text)
   local onScreen,_x,_y = World3dToScreen2d(x,y,z)
   local px,py,pz = table.unpack(GetGameplayCamCoords())
-  local scale = 0.35
+  local distance = Vdist(px,py,pz,x,y,z)
+  local scale = math.max(0.38, math.min(0.7, 0.38 + (distance * 0.004)))
   if onScreen then
     SetTextScale(0.0 * scale, 0.45 * scale)
     SetTextFont(4)
     SetTextProportional(1)
-    SetTextColour(255, 255, 255, 215)
+    SetTextColour(255, 255, 255, 235)
     SetTextDropshadow(0, 0, 0, 0, 255)
     SetTextEdge(2, 0, 0, 0, 150)
     SetTextDropShadow()
@@ -263,51 +378,164 @@ end
 
 -- Client-side state for selected loadout
 SelectedLoadout = SelectedLoadout or { bait = '', rod = '' }
+FishingNpcEntities = FishingNpcEntities or {}
 
--- Helper: nearest region detection (client has access to Regions from shared config)
-local function GetNearestRegion()
-  if not Regions then return nil end
-  local ped = PlayerPedId()
-  local px,py,pz = table.unpack(GetEntityCoords(ped))
-  local bestDist = math.huge
-  local best = nil
-  for k, r in pairs(Regions) do
-    local dx = px - r.x
-    local dy = py - r.y
-    local d = math.sqrt(dx*dx + dy*dy)
-    if d < bestDist then bestDist = d; best = r end
+local function RequestNpcModel(modelHash)
+  if not modelHash then return false end
+  RequestModel(modelHash)
+  local attempts = 0
+  while not HasModelLoaded(modelHash) and attempts < 50 do
+    Wait(10)
+    attempts = attempts + 1
   end
-  return best, bestDist
+  return HasModelLoaded(modelHash)
 end
+
+local function SpawnFishingNpc(region)
+  if not region or not region.npc then return nil end
+  local npcCfg = region.npc
+  local modelHash = GetHashKey(npcCfg.model or 's_m_y_fisher_01')
+  if not RequestNpcModel(modelHash) then return nil end
+
+  local ped = CreatePed(4, modelHash, npcCfg.x, npcCfg.y, npcCfg.z, npcCfg.h or 0.0, false, true)
+  if not ped or ped == 0 then return nil end
+  SetEntityAsMissionEntity(ped, true, true)
+  SetBlockingOfNonTemporaryEvents(ped, true)
+  SetPedCanBeTargetted(ped, false)
+  SetPedCanRagdoll(ped, false)
+  FreezeEntityPosition(ped, true)
+  SetEntityInvincible(ped, true)
+  if npcCfg.scenario then
+    TaskStartScenarioInPlace(ped, npcCfg.scenario, 0, true)
+  end
+  return ped
+end
+
+local function CreateFishingNpcs()
+  if not Regions then return end
+  for regionId, region in pairs(Regions) do
+    if not FishingNpcEntities[regionId] then
+      local ped = SpawnFishingNpc(region)
+      if ped then
+        FishingNpcEntities[regionId] = ped
+      end
+    end
+  end
+
+  if Config and Config.ShopNPC then
+    local shopModel = GetHashKey(Config.ShopNPC.model or 's_m_y_fisher_01')
+    if RequestNpcModel(shopModel) then
+      local shopPed = CreatePed(4, shopModel, Config.ShopNPC.x, Config.ShopNPC.y, Config.ShopNPC.z, Config.ShopNPC.h or 0.0, false, true)
+      if shopPed and shopPed ~= 0 then
+        SetEntityAsMissionEntity(shopPed, true, true)
+        SetBlockingOfNonTemporaryEvents(shopPed, true)
+        SetPedCanBeTargetted(shopPed, false)
+        FreezeEntityPosition(shopPed, true)
+        SetEntityInvincible(shopPed, true)
+        if Config.ShopNPC.scenario then
+          TaskStartScenarioInPlace(shopPed, Config.ShopNPC.scenario, 0, true)
+        end
+        FishingNpcEntities.shop = shopPed
+      end
+    end
+  end
+end
+
+local function StartFishingInteractions()
+  Citizen.CreateThread(function()
+    while true do
+      local ped = PlayerPedId()
+      local px, py, pz = table.unpack(GetEntityCoords(ped))
+      local target = nil
+      local targetType = nil
+      local targetDist = math.huge
+
+      if Config and Config.ShopNPC then
+        local shopDist = Vdist(px, py, pz, Config.ShopNPC.x, Config.ShopNPC.y, Config.ShopNPC.z)
+        local shopRadius = (Config.ShopInteractionRadius or 10.0)
+        if shopDist <= shopRadius and shopDist < targetDist then
+          target = Config.ShopNPC
+          targetType = 'shop'
+          targetDist = shopDist
+        end
+      end
+
+      if not target and Regions then
+        for _, region in pairs(Regions) do
+          local dist = Vdist(px, py, pz, region.x, region.y, region.z)
+          local proximity = math.max(18.0, math.min(40.0, (region.radius or 200.0) * (Config and Config.RegionInteractionRadiusMultiplier or 0.04)))
+          if dist <= proximity and dist < targetDist then
+            target = region
+            targetType = 'region'
+            targetDist = dist
+          end
+        end
+      end
+
+      if target then
+        local prompt = targetType == 'shop' and (target.prompt or 'E ile mağazaya gir') or (target.prompt or 'E ile balık tut')
+        local markerZ = targetType == 'shop' and (target.z or Config.ShopNPC.z) or (target.z or 0.0)
+        DrawMarker(1, target.x, target.y, markerZ - 0.95, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.2, 1.2, 0.7, 15, 180, 150, 120, false, true, 2, false, nil, nil, false)
+        DrawText3D(target.x, target.y, markerZ + 0.95, prompt)
+        if IsControlJustReleased(0, 38) then
+          if targetType == 'shop' then
+            TriggerEvent('x_fishing:openShopUI')
+          else
+            TriggerEvent('x_fishing:startCommandCast')
+          end
+        end
+      end
+
+      Wait(0)
+    end
+  end)
+end
+
+Citizen.CreateThread(function()
+  CreateFishingNpcs()
+  StartFishingInteractions()
+end)
 
 -- Handle NUI callbacks dispatched from x_ui (export expected by x_ui)
 exports('HandleNuiCallback', function(event, data, cb)
   if event == 'submit' then
-    -- Minigame submit: forward to server for validation
-    -- data: { success = bool, fishId = id, size = number, weight = number }
     TriggerServerEvent('x_fishing:minigameResult', data)
     cb({ ok = true })
     return
   elseif event == 'cancel' or event == 'giveup' then
-    -- Player closed or gave up; notify server if needed
     TriggerServerEvent('x_fishing:minigameCancelled', event, data)
+    if exports[Config.XUIResource] and exports[Config.XUIResource].CloseApp then
+      exports[Config.XUIResource]:CloseApp('fishing')
+    end
     cb({ ok = true })
     return
   elseif event == 'start' then
-    -- UI requested to start fishing with provided loadout
     local bait = data.bait or ''
     local rod = data.rod or ''
     SelectedLoadout.bait = bait
     SelectedLoadout.rod = rod
-    -- Start cast using nearest region
     local region = GetNearestRegion()
     local regionId = region and region.id or 'river'
     DoCast(regionId, bait, rod)
     cb({ ok = true })
     return
   elseif event == 'purchase' then
-    -- Shop purchase request
     TriggerServerEvent('x_fishing:buyItem', data)
+    cb({ ok = true })
+    return
+  elseif event == 'shop' then
+    if exports[Config.XUIResource] and exports[Config.XUIResource].SendAppMessage then
+      local inventory = {
+        worm = { label = 'Solucan', category = 'bait', description = 'Ekipman listende mevcut.', amount = 2, item = 'worm' },
+        bamboo_rod = { label = 'Bambu Olta', category = 'rod', description = 'Ekipman listende mevcut.', amount = 1, item = 'bamboo_rod' },
+        basic_reel = { label = 'Ucuz Makara', category = 'reel', description = 'Ekipman listende mevcut.', amount = 1, item = 'basic_reel' },
+      }
+      exports[Config.XUIResource]:SendAppMessage('fishing', { type = 'openShop', items = Config.ShopItems and Config.ShopItems or {}, inventory = inventory, message = 'Balıkçılık mağazası açıldı.' })
+    end
+    cb({ ok = true })
+    return
+  elseif event == 'status' then
+    TriggerServerEvent('x_fishing:requestStatus')
     cb({ ok = true })
     return
   elseif event == 'setLoadout' then
@@ -327,5 +555,12 @@ AddEventHandler('x_fishing:buyResult', function(result)
   end
   if result and result.message then
     TriggerEvent('chat:addMessage', { args = { '^5Balıkçılık', result.message } })
+  end
+end)
+
+RegisterNetEvent('x_fishing:statusReply')
+AddEventHandler('x_fishing:statusReply', function(msg)
+  if exports[Config.XUIResource] and exports[Config.XUIResource].SendAppMessage then
+    exports[Config.XUIResource]:SendAppMessage('fishing', { type = 'status', message = msg })
   end
 end)

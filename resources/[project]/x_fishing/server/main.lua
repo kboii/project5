@@ -478,6 +478,7 @@ AddEventHandler('x_fishing:requestStatus', function()
       -- send to client as notification
       local msg = ('Seviye: %s | XP: %s | Türler: %s | Toplam yakalanan: %s'):format(tostring(lvl), tostring(xp), tostring(summary.species), tostring(summary.total))
       Framework.Notify(src, 'Fishing Durum', msg, 'info')
+      TriggerClientEvent('x_fishing:statusReply', src, msg)
     end)
   end)
 end)

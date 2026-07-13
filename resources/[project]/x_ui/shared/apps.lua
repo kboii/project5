@@ -18,4 +18,5 @@ AppRegistry = {
     { name = 'phone',      resource = 'x_phone'      },
     { name = 'scoreboard', resource = 'x_scoreboard' },
     { name = 'tattoo',     resource = 'x_tattoo'     },
+    { name = 'fishing',    resource = 'x_fishing'    },
 }

@@ -43,4 +43,8 @@ files {
     'html/apps/phone/app.js',
     'html/apps/scoreboard/style.css',
     'html/apps/scoreboard/app.js',
+    'html/apps/tattoo/style.css',
+    'html/apps/tattoo/app.js',
+    'html/apps/fishing/style.css',
+    'html/apps/fishing/app.js',
 }
